@@ -1,6 +1,6 @@
 {
  "graph": "help",
- "exportedAt": "2026-11-26T15:34:38.609Z",
+ "exportedAt": "2026-12-02T00:07:56.012Z",
  "transport": "backend-api",
  "shortcuts": [
   [
@@ -9975,6 +9975,313 @@
      ":block/string": "Commentarii Roamani: Roam Depot Gems: Mobile Extensions -- [[January 28th, 2026]]",
      ":block/heading": 3,
      ":block/order": 21
+    },
+    {
+     ":block/refs": [
+      {
+       ":block/uid": "02-16-2026"
+      }
+     ],
+     ":block/children": [
+      {
+       ":block/children": [
+        {
+         ":block/uid": "ZhYxfbpnQ",
+         ":block/string": "![](https://ci3.googleusercontent.com/meips/ADKq_NY3D5VoUQ2L0MbrAwwETuGaPOd03w8K7isEg1EsjGrK6jpx3FSztzOQeaADNhJMwatQryOjbTVpVk5oUOlc2e4_u_9wAFe9KNpDnsK1hHdx2OeTVH7OT255z18WAWQ_x7-1SRgGssKN=s0-d-e1-ft#https://embed.filekitcdn.com/e/vudzdYPdpXbwDanZpLkZZM/bvRCRnfigNkXUKb13KzDbc/email)",
+         ":block/order": 0
+        }
+       ],
+       ":block/uid": "y9yQ27b5D",
+       ":block/string": "Hello Roamans! In this issue, we’re introducing **Callouts**: styled blocks with their own icons and colors for marking up tips, warnings, questions, and anything else that shouldn't get lost in the page. Plus a few quality of life fixes.",
+       ":block/order": 0
+      },
+      {
+       ":block/uid": "pbwBzKbUZ",
+       ":block/string": "---",
+       ":block/order": 1
+      },
+      {
+       ":block/children": [
+        {
+         ":block/refs": [
+          {
+           ":block/uid": "1pB0wvGmt"
+          }
+         ],
+         ":block/children": [
+          {
+           ":block/refs": [
+            {
+             ":block/uid": "e6ZjyPUL8"
+            }
+           ],
+           ":block/uid": "gIdzIrlHI",
+           ":block/string": "There are more types available including SUMMARY, INFO, DANGER, FAILURE, BUG, and EXAMPLE. See the [[Callouts]] page in the Roam help graph for all available types and how to style your own custom ones.",
+           ":block/order": 2
+          },
+          {
+           ":block/children": [
+            {
+             ":block/uid": "ZLXFr3rP2",
+             ":block/string": "![](https://ci3.googleusercontent.com/meips/ADKq_NYuAGzclpT1c7zsQrwmjVS9UY8B_AmejKOALsJMcmV1yuRngPX1WaM2TCFKzu6lAV67IzKaUFdkDJn0BzOw_igniu3dY5u6GygSpsqMcZG8kep2nMcpr-L5hsjxH8RoTP4b33hasnIu=s0-d-e1-ft#https://embed.filekitcdn.com/e/vudzdYPdpXbwDanZpLkZZM/2fgw7eK46CkxA3sMJ1amG2/email)",
+             ":block/order": 0
+            }
+           ],
+           ":block/uid": "cA_8JKo8E",
+           ":block/string": "They also fold, which is where it gets really nice. Add `+` or `-` after the type and the callout becomes collapsible: `+` starts open, `-` starts closed, click the header to toggle. Great for reference material you want nearby but not in your face.",
+           ":block/order": 4
+          },
+          {
+           ":block/children": [
+            {
+             ":block/uid": "NhHdbEDnA",
+             ":block/string": "![](https://ci3.googleusercontent.com/meips/ADKq_NYJbCo5tpS6Gmod9o4GVRAnhIuQhmAo7P77zvHtZ4ZGaCUxPhO4w6lV71ONhgTYaHHujSyeg51nIODY98I6FZeCpm29aSvETYPV0uaoOtBYun-oJA2vqRA-Kj5mzF_EmF8K=s0-d-e1-ft#https://embed.filekitcdn.com/e/vudzdYPdpXbwDanZpLkZZM/7UYxqM6ttP9NLyCHgBYyx7)",
+             ":block/order": 0
+            }
+           ],
+           ":block/uid": "S6MmHRVDA",
+           ":block/string": "Callouts can nest inside headings too: the title scales up while the body stays regular size, which gives you both structure and emphasis in one block.",
+           ":block/order": 5
+          },
+          {
+           ":block/refs": [
+            {
+             ":block/uid": "e6ZjyPUL8"
+            }
+           ],
+           ":block/children": [
+            {
+             ":block/uid": "1vm_YS0tf",
+             ":block/string": "![](https://ci3.googleusercontent.com/meips/ADKq_NZa1-gaIfyXgHXo6DEh9YUAgN3VZgJJcYtZILeVQmdKjJ-IXVnoRhzq9YcO2O15shacRmqma-Y1-uzjERpGI4Q_mCOC33XAmrCUdtQIElGaon-5R4pKGW13Npoy6O4F2iIjC_GE6p3U=s0-d-e1-ft#https://embed.filekitcdn.com/e/vudzdYPdpXbwDanZpLkZZM/uLeLWymqxf4V8bCTBa9WNM/email)",
+             ":block/order": 0
+            }
+           ],
+           ":block/uid": "2mxVm0LTJ",
+           ":block/string": "And if the built-in types aren't enough, you can make your own with CSS. Roam falls back to \"note\" styling for any type it doesn't recognize, but you can override the colors and icons to make it yours. That's how the \"Grandma's cookies\" and \"Security alert\" examples below came about. The [[Callouts]] page walks through how to set it up.",
+           ":block/order": 6
+          },
+          {
+           ":block/children": [
+            {
+             ":block/uid": "SvsmF4ukc",
+             ":block/string": "A few smaller things!",
+             ":block/order": 0
+            },
+            {
+             ":block/uid": "YpldyBhmu",
+             ":block/string": "**Markdown links** now handle URLs with parentheses and special characters correctly, so Wikipedia links no longer break. For URLs with really unusual characters, wrapping them in angle brackets (`<>`) should always do the trick.",
+             ":block/order": 1
+            },
+            {
+             ":block/uid": "YJ115hGSA",
+             ":block/string": "**Right-click any inline code block** and you'll see a new \"copy code\" option — grabs just the code, no formatting. Small thing, but you'll appreciate it the first time you use it.",
+             ":block/order": 2
+            },
+            {
+             ":block/children": [
+              {
+               ":block/uid": "BxNYLIk02",
+               ":block/string": "Fixed a bug that caused data loss in code blocks. Code blocks now save progress while you are typing in them, no need to click outside to save anymore.",
+               ":block/order": 0
+              },
+              {
+               ":block/uid": "aZ2I-s07w",
+               ":block/string": "Fixed a bug with code blocks where pasting + changing the language would open, then close the language picker without letting you select a language.",
+               ":block/order": 1
+              }
+             ],
+             ":block/uid": "fTdPWjbCJ",
+             ":children/view-type": "bullet",
+             ":block/string": "**🐞 Bug Fixes**",
+             ":block/order": 3
+            },
+            {
+             ":block/uid": "bPwEF3pDp",
+             ":block/string": "![](https://ci3.googleusercontent.com/meips/ADKq_Nall9YxNDCZGD6YPgz_qCqX2et2gDaIy1FHzoPsFZXlg1NnH-U3pbhYxqJQb9uzs7xFyl12wXAtUuMTKcSyQKaKh8MpB9j7uShM3nlpn7YWvW3uV4zKn2fmDVgoYwZt49fh382WXm4r=s0-d-e1-ft#https://embed.filekitcdn.com/e/vudzdYPdpXbwDanZpLkZZM/6itSAPoopMHoYaGL7gJoZD/email)",
+             ":block/order": 4
+            },
+            {
+             ":block/uid": "ZBbaV_IR_",
+             ":block/string": "That’s all for now! [Join our Slack channel here](https://75faf3df.click.convertkit-mail2.com/27uevme9vkioh86dl0ki3hg338344hghgl2q7/wnh2hghqnvndl3c7/aHR0cHM6Ly9qb2luLnNsYWNrLmNvbS90L3JvYW1yZXNlYXJjaC9zaGFyZWRfaW52aXRlL3p0LTNuMzF5ODF4ZS1QVllFWFQ2ck9ta1QwZjNveFd5VFlB), and don’t forget to check out [the Roam help graph](https://75faf3df.click.convertkit-mail2.com/27uevme9vkioh86dl0ki3hg338344hghgl2q7/reh8hohm4v4po5i2/aHR0cHM6Ly9yb2FtcmVzZWFyY2guY29tLyMvYXBwL2hlbHAvcGFnZS9FYzk3a2xyN3g=) for updates!",
+             ":block/order": 5
+            },
+            {
+             ":block/refs": [
+              {
+               ":block/uid": "2-eIgz-4z"
+              }
+             ],
+             ":block/children": [
+              {
+               ":block/uid": "aDYEtvGZM",
+               ":block/string": "[Read this post online!](https://75faf3df.click.convertkit-mail2.com/27uevme9vkioh86dl0ki3hg338344hghgl2q7/08hwh9h2vwv4pmsl/cm9hbS1yZXNlYXJjaC5raXQuY29tL3Bvc3RzL2NvbW1lbnRhcmlpLXJvYW1hbmktY2FsbG91dHM=)",
+               ":block/order": 0
+              }
+             ],
+             ":block/uid": "MGNwrI8KI",
+             ":block/string": "{{[[table]]}}",
+             ":block/order": 6
+            }
+           ],
+           ":block/uid": "bgT9Mo9jk",
+           ":block/string": "**Quality of Life Improvements**",
+           ":block/heading": 2,
+           ":block/order": 7
+          },
+          {
+           ":block/uid": "CDgbVS8uX",
+           ":block/string": "![](https://ci3.googleusercontent.com/meips/ADKq_NZQhqFXPiptWGL5dI-UpmbzISMY2MyhifZ4C-tI9thCgEI1PDxyl1PJT_Vecmp5TeJie7lVTNy_9UM5xiNv0lJcCqAwS8XifHhpgylHY06FT5qnw5wviC22JIwgyDD5PQJSSZ1zH1ge=s0-d-e1-ft#https://embed.filekitcdn.com/e/vudzdYPdpXbwDanZpLkZZM/wxN82RKuoR8xKhbWR6LJKL/email)",
+           ":block/order": 0
+          },
+          {
+           ":block/children": [
+            {
+             ":block/uid": "bS-QaHR68",
+             ":block/string": "**[!NOTE]** — General notes and information",
+             ":block/order": 0
+            },
+            {
+             ":block/uid": "JCuUr5Uva",
+             ":block/string": "**[!TIP]** — Helpful suggestions (aliases: hint, important)",
+             ":block/order": 1
+            },
+            {
+             ":block/uid": "nA936XCtM",
+             ":block/string": "**[!WARNING]** — Cautionary notes (aliases: caution, attention)",
+             ":block/order": 2
+            },
+            {
+             ":block/uid": "Saqw-AGgt",
+             ":block/string": "**[!SUCCESS]** — Completed items and wins (aliases: check, done)",
+             ":block/order": 3
+            },
+            {
+             ":block/uid": "GFHpzTjrn",
+             ":block/string": "**[!QUESTION]** — Questions and prompts (aliases: help, faq)",
+             ":block/order": 4
+            },
+            {
+             ":block/uid": "_x4BaiafO",
+             ":block/string": "**[!QUOTE]** — Quotations (alias: cite)",
+             ":block/order": 5
+            }
+           ],
+           ":block/uid": "AZ28_sXoH",
+           ":children/view-type": "bullet",
+           ":block/string": "![](https://ci3.googleusercontent.com/meips/ADKq_NYZ_CE9-yEvPjsIaFPD6_p-1MxnKgnrPV6meBdSmR132mzXaOzIcVL8zTuLZhnmiZ4rQ7scidnvlz6qMgj_QUvOAD3hOe86KUFtrZjbutoqcPB_WbiFSeTHJnn8JM6xKrKG8pRn82l_=s0-d-e1-ft#https://embed.filekitcdn.com/e/vudzdYPdpXbwDanZpLkZZM/cpET1RjxpspQr3VKCRTGHj/email)",
+           ":block/order": 1
+          },
+          {
+           ":block/uid": "-4iLGHUiZ",
+           ":block/string": "![](https://ci3.googleusercontent.com/meips/ADKq_Nax0kj39DwGpH0pP5xR0gk1-DSghxQA9You_VyHOVIMC_G_8AetnPiQXzB-0osJWjuNf-EpD8ZPgzh0W7yNGdFCp-UxkHcV_zgnN-bX25SDxd-C3KY3kBsLad_0y1NLgTqY9PCpZpfm=s0-d-e1-ft#https://embed.filekitcdn.com/e/vudzdYPdpXbwDanZpLkZZM/cJT61vYqAcUur2Y3FH6HwV/email)",
+           ":block/order": 3
+          }
+         ],
+         ":block/uid": "XKU6lE7yb",
+         ":block/string": "Callouts are built on [[Blockquote]]s, but with a type-specific icon and color that sets them apart visually. To create one, start a block with `[[>]] [[!NOTE]]` (or the shorthand `> [!NOTE]`). The first line becomes the title, and you add body text below with Shift+Enter. `/Callout` works too if you'd rather not remember the syntax. Once a callout exists, clicking its icon lets you switch the type.",
+         ":block/order": 0
+        }
+       ],
+       ":block/uid": "zUPwcxRt2",
+       ":block/string": "**Callouts**‼️",
+       ":block/heading": 1,
+       ":block/order": 2
+      }
+     ],
+     ":block/uid": "ur9vmHydd",
+     ":block/string": "Commentarii Roamani: Callouts! -- [[February 16th, 2026]]",
+     ":block/heading": 3,
+     ":block/order": 22
+    },
+    {
+     ":block/uid": "Xoal67dcv",
+     ":block/string": "Commentarii Roamani:  --",
+     ":block/heading": 3,
+     ":block/order": 23
+    },
+    {
+     ":block/uid": "Z0d_x6U1N",
+     ":block/string": "Commentarii Roamani:  --",
+     ":block/heading": 3,
+     ":block/order": 24
+    },
+    {
+     ":block/uid": "7zhMUvEBP",
+     ":block/string": "Commentarii Roamani:  --",
+     ":block/heading": 3,
+     ":block/order": 25
+    },
+    {
+     ":block/uid": "XfBOrszMa",
+     ":block/string": "Commentarii Roamani:  --",
+     ":block/heading": 3,
+     ":block/order": 26
+    },
+    {
+     ":block/uid": "o07ubzC-K",
+     ":block/string": "Commentarii Roamani:  --",
+     ":block/heading": 3,
+     ":block/order": 27
+    },
+    {
+     ":block/uid": "if0vVNz_7",
+     ":block/string": "Commentarii Roamani:  --",
+     ":block/heading": 3,
+     ":block/order": 28
+    },
+    {
+     ":block/uid": "VC0bZ2e_O",
+     ":block/string": "Commentarii Roamani:  --",
+     ":block/heading": 3,
+     ":block/order": 29
+    },
+    {
+     ":block/uid": "biBfWFJZ8",
+     ":block/string": "Commentarii Roamani:  --",
+     ":block/heading": 3,
+     ":block/order": 31
+    },
+    {
+     ":block/uid": "CQNA89ibu",
+     ":block/string": "Commentarii Roamani:  --",
+     ":block/heading": 3,
+     ":block/order": 32
+    },
+    {
+     ":block/uid": "R7pCJKYz3",
+     ":block/string": "Commentarii Roamani:  --",
+     ":block/heading": 3,
+     ":block/order": 33
+    },
+    {
+     ":block/uid": "j_kDzGOGp",
+     ":block/string": "Commentarii Roamani:  --",
+     ":block/heading": 3,
+     ":block/order": 34
+    },
+    {
+     ":block/uid": "tmcL665IU",
+     ":block/string": "Commentarii Roamani:  --",
+     ":block/heading": 3,
+     ":block/order": 35
+    },
+    {
+     ":block/uid": "DRGIfEHM0",
+     ":block/string": "Commentarii Roamani:  --",
+     ":block/heading": 3,
+     ":block/order": 36
+    },
+    {
+     ":block/uid": "HCP-dhfkq",
+     ":block/string": "Commentarii Roamani:  --",
+     ":block/heading": 3,
+     ":block/order": 37
+    },
+    {
+     ":block/uid": "-KH7R6SQw",
+     ":block/string": "Commentarii Roamani:  --",
+     ":block/heading": 3,
+     ":block/order": 30
     }
    ],
    ":block/uid": "LKSQjgM-a",
@@ -21116,6 +21423,10 @@
   {
    ":node/title": "Lisp",
    ":block/uid": "v1qPvzKP8"
+  },
+  {
+   ":node/title": "February 16th, 2026",
+   ":block/uid": "02-16-2026"
   },
   {
    ":node/title": "Hacking and Coding",
