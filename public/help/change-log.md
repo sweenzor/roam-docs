@@ -601,7 +601,11 @@
         - **Q: Do I need the desktop app?**: Roam Desk works everywhere, the web included. Desktop Sidecar (which is the preferred way to use Desk on your computer) does need the desktop app
         - **Q: I have more than one graph.** Each graph has its own Desk. The Sidecar pairs with one graph at a time; in the others, `opt-shift-s` opens the Desk inside the window
         - **Q: Encrypted graphs?** Yes, once the graph is unlocked in its window
-        - **Q: Can I change the shortcuts?** The Sidecar's own shortcut in the Sidecar menu (topbar of the desktop app, the OS one); the others in Hotkeys settings
+        - **Q: Can I change the shortcuts?** The Sidecar's own shortcut in the Sidecar menu (topbar of the desktop app, the OS one); the others in Hotkeys settings.
+          - **Mac:** the Sidecar menu is in the macOS menu bar at the very top of your screen, next to File, Edit, View
+            - ![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Fhelp%2FWnWsw2g6er.png?alt=media&token=45c61dd2-9faf-475e-9835-ff28e35e86a7)
+          - **Windows:** click the **☰** button in the top-left corner of the Roam window, then go to **Sidecar**
+            - ![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Fhelp%2F7Ewt6V-WK5.png?alt=media&token=e80d8f50-cfd8-427c-851d-e184cd81a04e)
       - Bugs, questions, ideas? [Contact us]([[Roam Support]]) via our slack or email us at support@roamresearch.com or via chat
     - [[Desktop App]] 0.0.42: Roam Sidecar
       - Update with Check for Updates, or download it from roamresearch.com
