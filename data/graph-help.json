@@ -1,6 +1,6 @@
 {
  "graph": "help",
- "exportedAt": "2026-12-03T05:24:10.673Z",
+ "exportedAt": "2026-12-04T06:13:21.679Z",
  "transport": "backend-api",
  "shortcuts": [
   [
@@ -36139,7 +36139,7 @@
        ":block/uid": "z7nDW4FYi",
        ":block/string": "[[2021]]",
        ":block/heading": 3,
-       ":block/order": 60
+       ":block/order": 61
       },
       {
        ":block/refs": [
@@ -39302,7 +39302,7 @@
        ":block/uid": "oEUzBpPVt",
        ":block/string": "[[2022]]",
        ":block/heading": 3,
-       ":block/order": 59
+       ":block/order": 60
       },
       {
        ":block/refs": [
@@ -43884,7 +43884,7 @@
        ":block/uid": "3DcyG9fYJ",
        ":block/string": "[[2023]]",
        ":block/heading": 3,
-       ":block/order": 58
+       ":block/order": 59
       },
       {
        ":block/refs": [
@@ -49722,7 +49722,7 @@
        ":block/uid": "N8o9mOFxV",
        ":block/string": "[[2024]]",
        ":block/heading": 3,
-       ":block/order": 57
+       ":block/order": 58
       },
       {
        ":block/refs": [
@@ -58864,7 +58864,7 @@
        ":block/uid": "e3HyGxGmz",
        ":block/string": "[[2025]]",
        ":block/heading": 3,
-       ":block/order": 56
+       ":block/order": 57
       },
       {
        ":block/refs": [
@@ -59034,7 +59034,7 @@
        ],
        ":block/uid": "-R8L5nZLD",
        ":block/string": "[[March 11th, 2026]]",
-       ":block/order": 54
+       ":block/order": 55
       },
       {
        ":block/refs": [
@@ -59158,7 +59158,7 @@
        ],
        ":block/uid": "e5HOoYOYK",
        ":block/string": "[[March 24th, 2026]]",
-       ":block/order": 53
+       ":block/order": 54
       },
       {
        ":block/refs": [
@@ -59197,7 +59197,7 @@
        ],
        ":block/uid": "hP0WzVCb3",
        ":block/string": "[[March 30th, 2026]]",
-       ":block/order": 52
+       ":block/order": 53
       },
       {
        ":block/refs": [
@@ -59696,7 +59696,7 @@
        ],
        ":block/uid": "kYfXB-KfD",
        ":block/string": "[[March 31st, 2026]]",
-       ":block/order": 51
+       ":block/order": 52
       },
       {
        ":block/refs": [
@@ -59760,7 +59760,7 @@
        ],
        ":block/uid": "hy237MoSG",
        ":block/string": "[[April 10th, 2026]]",
-       ":block/order": 50
+       ":block/order": 51
       },
       {
        ":block/refs": [
@@ -59982,7 +59982,7 @@
        ],
        ":block/uid": "Ld3WwhXAJ",
        ":block/string": "[[April 14th, 2026]]",
-       ":block/order": 49
+       ":block/order": 50
       },
       {
        ":block/refs": [
@@ -60033,7 +60033,7 @@
        ],
        ":block/uid": "FX03un0yx",
        ":block/string": "[[April 15th, 2026]]",
-       ":block/order": 48
+       ":block/order": 49
       },
       {
        ":block/refs": [
@@ -60082,7 +60082,7 @@
        ],
        ":block/uid": "Tdxn9p6T-",
        ":block/string": "[[April 17th, 2026]]",
-       ":block/order": 47
+       ":block/order": 48
       },
       {
        ":block/refs": [
@@ -61762,7 +61762,7 @@
        ],
        ":block/uid": "yYmOmnffK",
        ":block/string": "[[April 27th, 2026]]",
-       ":block/order": 46
+       ":block/order": 47
       },
       {
        ":block/refs": [
@@ -61842,7 +61842,7 @@
        ],
        ":block/uid": "E8B5FpUqb",
        ":block/string": "[[May 1st, 2026]]",
-       ":block/order": 45
+       ":block/order": 46
       },
       {
        ":block/refs": [
@@ -62026,7 +62026,7 @@
        ],
        ":block/uid": "_bXQOG7-W",
        ":block/string": "[[May 4th, 2026]]",
-       ":block/order": 44
+       ":block/order": 45
       },
       {
        ":block/refs": [
@@ -62125,7 +62125,7 @@
        ],
        ":block/uid": "77u8rD3tN",
        ":block/string": "[[May 5th, 2026]]",
-       ":block/order": 43
+       ":block/order": 44
       },
       {
        ":block/refs": [
@@ -62188,7 +62188,7 @@
        ],
        ":block/uid": "4jefQzlrL",
        ":block/string": "[[May 15th, 2026]]",
-       ":block/order": 42
+       ":block/order": 43
       },
       {
        ":block/refs": [
@@ -62244,7 +62244,7 @@
        ],
        ":block/uid": "yCa6IFyF-",
        ":block/string": "[[May 21st, 2026]]",
-       ":block/order": 41
+       ":block/order": 42
       },
       {
        ":block/refs": [
@@ -62285,7 +62285,7 @@
        ],
        ":block/uid": "s1JCTlMYp",
        ":block/string": "[[May 28th, 2026]]",
-       ":block/order": 40
+       ":block/order": 41
       },
       {
        ":block/refs": [
@@ -62327,7 +62327,7 @@
        ],
        ":block/uid": "GtQy1iARj",
        ":block/string": "[[June 1st, 2026]]",
-       ":block/order": 39
+       ":block/order": 40
       },
       {
        ":block/refs": [
@@ -62454,7 +62454,7 @@
        ],
        ":block/uid": "FfZFcIMVi",
        ":block/string": "[[June 2nd, 2026]]",
-       ":block/order": 38
+       ":block/order": 39
       },
       {
        ":block/refs": [
@@ -62490,7 +62490,7 @@
        ],
        ":block/uid": "o0biga_ls",
        ":block/string": "[[June 9th, 2026]]",
-       ":block/order": 37
+       ":block/order": 38
       },
       {
        ":block/refs": [
@@ -62519,7 +62519,7 @@
        ],
        ":block/uid": "1oHVhjf1j",
        ":block/string": "[[June 10th, 2026]]",
-       ":block/order": 36
+       ":block/order": 37
       },
       {
        ":block/refs": [
@@ -62558,7 +62558,7 @@
        ],
        ":block/uid": "jlW42mQ3s",
        ":block/string": "[[June 11th, 2026]]",
-       ":block/order": 35
+       ":block/order": 36
       },
       {
        ":block/refs": [
@@ -63105,7 +63105,7 @@
        ],
        ":block/uid": "Wp3IwehIi",
        ":block/string": "[[June 13th, 2026]]",
-       ":block/order": 34
+       ":block/order": 35
       },
       {
        ":block/refs": [
@@ -63246,7 +63246,7 @@
        ],
        ":block/uid": "T7MyhAu_Z",
        ":block/string": "[[June 30th, 2026]]",
-       ":block/order": 33
+       ":block/order": 34
       },
       {
        ":block/refs": [
@@ -63302,7 +63302,7 @@
        ],
        ":block/uid": "MdrAuMqaU",
        ":block/string": "[[July 2nd, 2026]]",
-       ":block/order": 32
+       ":block/order": 33
       },
       {
        ":block/refs": [
@@ -63331,7 +63331,7 @@
        ],
        ":block/uid": "MUux5EgdX",
        ":block/string": "[[July 6th, 2026]]",
-       ":block/order": 31
+       ":block/order": 32
       },
       {
        ":block/refs": [
@@ -63365,7 +63365,7 @@
        ],
        ":block/uid": "Omo5TNL1L",
        ":block/string": "[[July 7th, 2026]]",
-       ":block/order": 30
+       ":block/order": 31
       },
       {
        ":block/refs": [
@@ -63544,7 +63544,7 @@
        ],
        ":block/uid": "6kZb0aiyX",
        ":block/string": "[[July 10th, 2026]]",
-       ":block/order": 29
+       ":block/order": 30
       },
       {
        ":block/refs": [
@@ -63697,7 +63697,7 @@
        ],
        ":block/uid": "VoTSRMSbW",
        ":block/string": "[[July 13th, 2026]]",
-       ":block/order": 28
+       ":block/order": 29
       },
       {
        ":block/refs": [
@@ -63731,7 +63731,7 @@
        ],
        ":block/uid": "x3tGBCvQq",
        ":block/string": "[[July 15th, 2026]]",
-       ":block/order": 27
+       ":block/order": 28
       },
       {
        ":block/refs": [
@@ -63760,7 +63760,7 @@
        ],
        ":block/uid": "CNp2sgkob",
        ":block/string": "[[July 23rd, 2026]]",
-       ":block/order": 26
+       ":block/order": 27
       },
       {
        ":block/refs": [
@@ -63811,7 +63811,7 @@
        ],
        ":block/uid": "Oe6_LO9ka",
        ":block/string": "[[July 28th, 2026]]",
-       ":block/order": 25
+       ":block/order": 26
       },
       {
        ":block/refs": [
@@ -63871,7 +63871,7 @@
        ],
        ":block/uid": "jYcUoRTGl",
        ":block/string": "[[July 29th, 2026]]",
-       ":block/order": 24
+       ":block/order": 25
       },
       {
        ":block/refs": [
@@ -64511,7 +64511,7 @@
        ],
        ":block/uid": "iYlYbcCWh",
        ":block/string": "[[August 11th, 2026]]",
-       ":block/order": 23
+       ":block/order": 24
       },
       {
        ":block/refs": [
@@ -66102,7 +66102,7 @@
        ],
        ":block/uid": "YXoTyc5pB",
        ":block/string": "[[August 22nd, 2026]]",
-       ":block/order": 22
+       ":block/order": 23
       },
       {
        ":block/refs": [
@@ -66119,7 +66119,7 @@
        ],
        ":block/uid": "3uD6RaJ7K",
        ":block/string": "[[September 9th, 2026]]",
-       ":block/order": 21
+       ":block/order": 22
       },
       {
        ":block/refs": [
@@ -66611,7 +66611,7 @@
        ],
        ":block/uid": "ZCXwQjjYw",
        ":block/string": "[[September 11th, 2026]]",
-       ":block/order": 20
+       ":block/order": 21
       },
       {
        ":block/refs": [
@@ -66827,7 +66827,7 @@
        ],
        ":block/uid": "kBLGC17Sb",
        ":block/string": "[[September 28th, 2026]]",
-       ":block/order": 19
+       ":block/order": 20
       },
       {
        ":block/refs": [
@@ -67243,7 +67243,7 @@
        ],
        ":block/uid": "wSIxrE1g0",
        ":block/string": "[[September 29th, 2026]]",
-       ":block/order": 18
+       ":block/order": 19
       },
       {
        ":block/refs": [
@@ -67864,7 +67864,7 @@
        ],
        ":block/uid": "hI0U1YW-Q",
        ":block/string": "[[October 6th, 2026]]",
-       ":block/order": 17
+       ":block/order": 18
       },
       {
        ":block/refs": [
@@ -68456,7 +68456,7 @@
        ],
        ":block/uid": "qNY6cTAg7",
        ":block/string": "[[October 7th, 2026]]",
-       ":block/order": 16
+       ":block/order": 17
       },
       {
        ":block/refs": [
@@ -69032,7 +69032,7 @@
        ],
        ":block/uid": "E3sxVLAyU",
        ":block/string": "[[October 15th, 2026]]",
-       ":block/order": 15
+       ":block/order": 16
       },
       {
        ":block/refs": [
@@ -69078,7 +69078,7 @@
        ],
        ":block/uid": "NPRJNQ9Qt",
        ":block/string": "[[October 16th, 2026]]",
-       ":block/order": 14
+       ":block/order": 15
       },
       {
        ":block/refs": [
@@ -69127,7 +69127,7 @@
        ],
        ":block/uid": "c_5TqF_pf",
        ":block/string": "[[October 19th, 2026]]",
-       ":block/order": 13
+       ":block/order": 14
       },
       {
        ":block/refs": [
@@ -69183,7 +69183,7 @@
        ],
        ":block/uid": "yUIUTqPfV",
        ":block/string": "[[October 22nd, 2026]]",
-       ":block/order": 12
+       ":block/order": 13
       },
       {
        ":block/refs": [
@@ -69212,7 +69212,7 @@
        ],
        ":block/uid": "Md_GurA4p",
        ":block/string": "[[October 23rd, 2026]]",
-       ":block/order": 11
+       ":block/order": 12
       },
       {
        ":block/refs": [
@@ -69364,7 +69364,7 @@
        ],
        ":block/uid": "9Sl1WrMJg",
        ":block/string": "[[October 26th, 2026]]",
-       ":block/order": 10
+       ":block/order": 11
       },
       {
        ":block/refs": [
@@ -69751,7 +69751,7 @@
        ],
        ":block/uid": "iGAh8RzEq",
        ":block/string": "[[October 27th, 2026]]",
-       ":block/order": 9
+       ":block/order": 10
       },
       {
        ":block/refs": [
@@ -69974,7 +69974,7 @@
        ],
        ":block/uid": "6s-CszDMY",
        ":block/string": "[[October 28th, 2026]]",
-       ":block/order": 8
+       ":block/order": 9
       },
       {
        ":block/refs": [
@@ -70306,7 +70306,7 @@
        ],
        ":block/uid": "rwgrNch7h",
        ":block/string": "[[November 2nd, 2026]]",
-       ":block/order": 7
+       ":block/order": 8
       },
       {
        ":block/refs": [
@@ -70818,7 +70818,7 @@
        ],
        ":block/uid": "3WqwN9Fnj",
        ":block/string": "[[November 6th, 2026]]",
-       ":block/order": 6
+       ":block/order": 7
       },
       {
        ":block/refs": [
@@ -74156,7 +74156,7 @@
        ":block/uid": "Yb9Rk9-46",
        ":block/string": "[[2026]]",
        ":block/heading": 3,
-       ":block/order": 55
+       ":block/order": 56
       },
       {
        ":block/refs": [
@@ -74518,7 +74518,7 @@
        ],
        ":block/uid": "LHjUcqkIi",
        ":block/string": "[[November 10th, 2026]]",
-       ":block/order": 5
+       ":block/order": 6
       },
       {
        ":block/refs": [
@@ -74756,7 +74756,7 @@
        ],
        ":block/uid": "47aSyFxyr",
        ":block/string": "[[November 11th, 2026]]",
-       ":block/order": 4
+       ":block/order": 5
       },
       {
        ":block/refs": [
@@ -75366,7 +75366,7 @@
        ],
        ":block/uid": "FAN8OiEGf",
        ":block/string": "[[November 17th, 2026]]",
-       ":block/order": 3
+       ":block/order": 4
       },
       {
        ":block/refs": [
@@ -76232,7 +76232,7 @@
        ],
        ":block/uid": "IFIuG9gdd",
        ":block/string": "[[November 19th, 2026]]",
-       ":block/order": 2
+       ":block/order": 3
       },
       {
        ":block/refs": [
@@ -76319,7 +76319,7 @@
        ],
        ":block/uid": "v13-4KSxG",
        ":block/string": "[[November 20th, 2026]]",
-       ":block/order": 1
+       ":block/order": 2
       },
       {
        ":block/refs": [
@@ -76916,6 +76916,581 @@
        ],
        ":block/uid": "hKmfrFKLs",
        ":block/string": "[[November 24th, 2026]]",
+       ":block/order": 1
+      },
+      {
+       ":block/refs": [
+        {
+         ":block/uid": "12-03-2026"
+        }
+       ],
+       ":block/children": [
+        {
+         ":block/refs": [
+          {
+           ":block/uid": "TpA4naC1T"
+          }
+         ],
+         ":block/children": [
+          {
+           ":block/children": [
+            {
+             ":block/uid": "u4TpCCfdy",
+             ":block/string": "See, sort and clean up the files uploaded to your Roam graph.",
+             ":block/order": 0
+            },
+            {
+             ":block/uid": "SZ15SWqJn",
+             ":block/string": "![The Files list in Roam: twelve uploaded files with their type, size, mentions and the date they were added](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/files.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/files.png)",
+             ":block/order": 1
+            },
+            {
+             ":block/uid": "pUycqbuIv",
+             ":block/string": "Every picture, PDF, recording and video you drop into Roam is stored with your graph, and Roam has no place to look at them all. File Manager adds one: Files, in the left sidebar under All Pages. It lists every file in your blocks in a table that works like All Pages, shows which files no block mentions any more, and lets you delete the ones you don't want to keep.",
+             ":block/order": 2
+            },
+            {
+             ":block/uid": "5u6Vm2UyS",
+             ":block/string": "Nothing in your graph is changed, and nothing is deleted unless you confirm it.",
+             ":block/order": 3
+            },
+            {
+             ":block/children": [
+              {
+               ":block/uid": "4zbYs8TYm",
+               ":block/string": "Install File Manager from Roam Depot.",
+               ":block/order": 0
+              },
+              {
+               ":block/uid": "gIw8esgDu",
+               ":block/string": "Click Files in the left sidebar, under All Pages.",
+               ":block/order": 1
+              },
+              {
+               ":block/uid": "v0dNqT8la",
+               ":block/string": "The first time the list opens it fetches each file's size, upload date and name from Roam's file storage. On a graph with many files that takes a few seconds (about 75 files a second). A progress bar in the middle of the list shows how far it has got, and the list waits, dimmed, until every size is in.",
+               ":block/order": 2
+              },
+              {
+               ":block/uid": "9JJWXffDC",
+               ":block/string": "![The list just after it was opened for the first time: dimmed, with a progress bar in the middle and some sizes still to come](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/first-open.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/first-open.png)",
+               ":block/order": 3
+              },
+              {
+               ":block/uid": "rMAh7CFbt",
+               ":block/string": "After that it's all kept on your device, and the list opens at once. The same bar shows for a moment when a sort takes a while, which only happens with tens of thousands of files.",
+               ":block/order": 4
+              }
+             ],
+             ":block/uid": "IsiTsB4fr",
+             ":children/view-type": "numbered",
+             ":block/string": "Getting started",
+             ":block/heading": 2,
+             ":block/order": 4
+            },
+            {
+             ":block/children": [
+              {
+               ":block/refs": [
+                {
+                 ":block/uid": "2-eIgz-4z"
+                }
+               ],
+               ":block/children": [
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "rMBTPhIYF",
+                   ":block/string": "What it shows",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "8umNBa2EH",
+                 ":block/string": "Column",
+                 ":block/order": 0
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "fBDVx5KMT",
+                   ":block/string": "The name the file was uploaded with, with its picture, and next to it in grey the page (or pages) it's on. Click the name to open the file.",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "CRJneMeS_",
+                 ":block/string": "Name",
+                 ":block/order": 1
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "Z9nEqOTSG",
+                   ":block/string": "PNG, PDF, MP4 and so on.",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "8q5WJ_gd5",
+                 ":block/string": "Type",
+                 ":block/order": 2
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "g4crEVUh_",
+                   ":block/string": "How much of your storage the file takes.",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "hiE-RCKO2",
+                 ":block/string": "Size",
+                 ":block/order": 3
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "ufw6XS-T8",
+                   ":block/string": "How many blocks the file is in. Click the count to [see those blocks](https://github.com/sweenzor/roam-file-manager#mentions).",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "6SOMiegqf",
+                 ":block/string": "Mentions",
+                 ":block/order": 4
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "dwH1q9yLZ",
+                   ":block/string": "The day the file was uploaded.",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "eVwOLHl8B",
+                 ":block/string": "Added",
+                 ":block/order": 5
+                }
+               ],
+               ":block/uid": "Un39hpmtp",
+               ":block/string": "{{[[table]]}}",
+               ":block/order": 0
+              },
+              {
+               ":block/uid": "U6P95W86Z",
+               ":block/string": "Above the list, next to the trash, is the number of files in the graph. While a search or a filter narrows the list it reads as shown / all, as in 5 / 12 Files.",
+               ":block/order": 1
+              },
+              {
+               ":block/uid": "pd-FaP_2R",
+               ":block/string": "The eye above the list hides the columns you don't need.",
+               ":block/order": 2
+              },
+              {
+               ":block/uid": "UeR5B_SlF",
+               ":block/string": "![The Show or Hide Columns menu, with a switch for Type, Size, Mentions and Added](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/columns.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/columns.png)",
+               ":block/order": 3
+              },
+              {
+               ":block/children": [
+                {
+                 ":block/uid": "EGBCOblRK",
+                 ":block/string": "Click a column's heading or its arrows to sort by it. The list starts with the newest files first. Here it's sorted by Size, largest first, which is the quick way to see what takes up your storage.",
+                 ":block/order": 0
+                },
+                {
+                 ":block/uid": "oAzYlTcHS",
+                 ":block/string": "![The list sorted by size, with the largest file first](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/sort.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/sort.png)",
+                 ":block/order": 1
+                }
+               ],
+               ":block/uid": "KIGru4gHt",
+               ":block/string": "Sort",
+               ":block/heading": 3,
+               ":block/order": 4
+              },
+              {
+               ":block/children": [
+                {
+                 ":block/uid": "pJlikC8Qs",
+                 ":block/string": "Search Files looks in file names, in types (type `pdf`) and in the names of the pages files are on. Here `paint` finds the files on the page Paint and finishes.",
+                 ":block/order": 0
+                },
+                {
+                 ":block/uid": "pKzwSBVhH",
+                 ":block/string": "![Searching for paint lists the files on the page Paint and finishes](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/search.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/search.png)",
+                 ":block/order": 1
+                }
+               ],
+               ":block/uid": "9eYKYruAk",
+               ":block/string": "Search",
+               ":block/heading": 3,
+               ":block/order": 5
+              },
+              {
+               ":block/children": [
+                {
+                 ":block/uid": "3ILsOdyDT",
+                 ":block/string": "The filter narrows the list to Images, PDFs, Audio, Video or Other files. Its last switch, Unused, lists the files that no block mentions any more: they show 0 under Mentions.",
+                 ":block/order": 0
+                },
+                {
+                 ":block/uid": "RtVNFvoyT",
+                 ":block/string": "![The filter with Unused switched on: two files with 0 mentions](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/unused.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/unused.png)",
+                 ":block/order": 1
+                },
+                {
+                 ":block/uid": "gxMLLpt24",
+                 ":block/string": "When you delete a block that holds an upload, Roam keeps the file in its storage. Those are the files Unused finds.",
+                 ":block/order": 2
+                }
+               ],
+               ":block/uid": "ysbgQgOD0",
+               ":block/string": "Filter, and files nothing uses",
+               ":block/heading": 3,
+               ":block/order": 6
+              }
+             ],
+             ":block/uid": "Wb9H9bYYz",
+             ":block/string": "The list",
+             ":block/heading": 2,
+             ":block/order": 5
+            },
+            {
+             ":block/children": [
+              {
+               ":block/uid": "D2yMMj3d-",
+               ":block/string": "The grid button above the list shows the files as thumbnails: each file's picture with its name, type, size and mentions. Point at a video for its player: it plays in its thumbnail. Click the button again for the list.",
+               ":block/order": 0
+              },
+              {
+               ":block/uid": "aovr9gqX7",
+               ":block/string": "![The files as thumbnails, with the sort button next to the search](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/thumbnails.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/thumbnails.png)",
+               ":block/order": 1
+              },
+              {
+               ":block/uid": "dL8jvuHE-",
+               ":block/string": "Thumbnails have no column headings, so the sort button next to the search sorts them, by Added, Size, Mentions, Type or name.",
+               ":block/order": 2
+              }
+             ],
+             ":block/uid": "6Amk2Nlq3",
+             ":block/string": "Thumbnails",
+             ":block/heading": 2,
+             ":block/order": 6
+            },
+            {
+             ":block/children": [
+              {
+               ":block/uid": "xyswwWvh9",
+               ":block/string": "Hover over a picture to see it larger.",
+               ":block/order": 0
+              },
+              {
+               ":block/uid": "hq5TeLAs9",
+               ":block/string": "![Hovering over a picture in the list shows it larger](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/preview.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/preview.png)",
+               ":block/order": 1
+              },
+              {
+               ":block/uid": "FDQ6G6h_Y",
+               ":block/string": "Hover over a video to play it. It starts without sound, and its controls turn the sound on.",
+               ":block/order": 2
+              },
+              {
+               ":block/uid": "n9gIpEk6m",
+               ":block/string": "![Hovering over a video in the list plays it in a small player with controls](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/video.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/video.png)",
+               ":block/order": 3
+              },
+              {
+               ":block/uid": "8zzh8DEFp",
+               ":block/string": "A video's small picture in the list is a frame of the video itself.",
+               ":block/order": 4
+              }
+             ],
+             ":block/uid": "nSAQFjyoL",
+             ":block/string": "Previews",
+             ":block/heading": 2,
+             ":block/order": 7
+            },
+            {
+             ":block/children": [
+              {
+               ":block/uid": "ct9n90_5Z",
+               ":block/string": "Mentions counts the blocks a file is in. Click the count to open those blocks in the right sidebar, the way All Pages opens a page's mentions. The list stays where it is.",
+               ":block/order": 0
+              },
+              {
+               ":block/uid": "WECimLRyw",
+               ":block/string": "![The blocks that hold a floor plan, open in the right sidebar next to the list](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/mentions.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/mentions.png)",
+               ":block/order": 1
+              }
+             ],
+             ":block/uid": "UpfxKCvzO",
+             ":block/string": "Mentions",
+             ":block/heading": 2,
+             ":block/order": 8
+            },
+            {
+             ":block/children": [
+              {
+               ":block/uid": "gZyry-3zd",
+               ":block/string": "Tick one or more files and press the trash. Roam asks you to confirm, and shows each file with its picture (for a video, a frame of it), its type and size, and its mentions.",
+               ":block/order": 0
+              },
+              {
+               ":block/uid": "UecF0A1tl",
+               ":block/string": "![The confirmation for two files with 0 mentions, asking whether to permanently delete 2 files](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/delete.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/delete.png)",
+               ":block/order": 1
+              },
+              {
+               ":block/uid": "CzwL7jTP2",
+               ":block/string": "Deleting is permanent. The file is removed from Roam's storage and can't be brought back.",
+               ":block/order": 2
+              },
+              {
+               ":block/refs": [
+                {
+                 ":block/uid": "2-eIgz-4z"
+                }
+               ],
+               ":block/children": [
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "HD6jLoop2",
+                   ":block/string": "What deleting does",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "QNtd_RIA5",
+                 ":block/string": "",
+                 ":block/order": 0
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "D8ySUmt97",
+                   ":block/string": "It's in none of your blocks, so nothing in your graph changes.",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "ypOrBRwSq",
+                 ":block/string": "A file with 0 mentions",
+                 ":block/order": 1
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "56Jx47OmP",
+                   ":block/string": "The file goes, and those blocks are left as they are: they'll show a broken image or a dead link. The confirmation warns you first, and you have to click the red button. Enter doesn't confirm.",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "u5nDqT0f2",
+                 ":block/string": "A file that blocks still mention",
+                 ":block/order": 2
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "P-Lnholy_",
+                   ":block/string": "It's kept. Just before deleting, File Manager looks at your graph once more: a file that a block mentions by now, that one of Roam's PDF pages still shows, or that a block keeps outside its text (a picture in a drawing, for one) is not deleted, and a message says which files were kept and why. If the graph can't be checked, nothing is deleted.",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "77AvjSTS2",
+                 ":block/string": "A file with 0 mentions that your graph still uses",
+                 ":block/order": 3
+                }
+               ],
+               ":block/uid": "EbheunY5M",
+               ":block/string": "{{[[table]]}}",
+               ":block/order": 3
+              },
+              {
+               ":block/uid": "Zhho8RsBv",
+               ":block/string": "![The confirmation for three files that blocks still mention, with a red warning that deleting cannot be undone and that the blocks will be left with broken images and links](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/delete-warning.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/delete-warning.png)",
+               ":block/order": 4
+              },
+              {
+               ":block/uid": "T5XTL9FBq",
+               ":block/string": "In the confirmation you can hover over a picture or video to see or play it, and click a mentions count to look at the blocks first: the confirmation closes, nothing is deleted and your ticks stay.",
+               ":block/order": 5
+              },
+              {
+               ":block/uid": "3qvJ5Ewy3",
+               ":block/string": "Once you've confirmed, the confirmation stays until the delete has finished. Leaving Files meanwhile stops it before the next file.",
+               ":block/order": 6
+              }
+             ],
+             ":block/uid": "mVIgwzpzf",
+             ":block/string": "Deleting files",
+             ":block/heading": 2,
+             ":block/order": 9
+            },
+            {
+             ":block/children": [
+              {
+               ":block/uid": "7fsw5YjpB",
+               ":block/string": "In a local graph Roam's desktop app keeps the files on your computer rather than in Roam's file storage. File Manager lists them with their mentions, sizes, thumbnails and previews, and finds and deletes unused ones, as in any graph. This needs Roam's desktop app: a browser doesn't have a local graph's files.",
+               ":block/order": 0
+              },
+              {
+               ":block/uid": "9LBTAxa_Q",
+               ":block/string": "![The Files list in a local graph: the kitchen files the blocks hold, the pictures listed by the names Roam stored them under](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/local.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-file-manager/f654b2cfefbf599cc239a7134f2f9e1cd4dd2f11/docs/images/local.png)",
+               ":block/order": 1
+              },
+              {
+               ":block/refs": [
+                {
+                 ":block/uid": "2-eIgz-4z"
+                }
+               ],
+               ":block/children": [
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "jy8lr7rmg",
+                   ":block/string": "In a local graph",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "fITsxxmSn",
+                 ":block/string": "",
+                 ":block/order": 0
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "g-eZU9Ycs",
+                   ":block/string": "Roam keeps a local file under the name it stored it as, not the name it was uploaded with, so that's the name listed, as in Roam's Settings > Attachments.",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "yt7UMRizY",
+                 ":block/string": "Name",
+                 ":block/order": 1
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "uFFndoIlp",
+                   ":block/string": "As in any graph.",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "qy7Dp6pDU",
+                 ":block/string": "Mentions, sort, search, thumbnails, previews",
+                 ":block/order": 2
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "7trFBKBhK",
+                   ":block/string": "As in any graph: a file File Manager has seen in a block, and that no block holds any more, shows 0 mentions, and a deleted file is removed from your computer. A file that lost its block before File Manager was installed isn't listed: Roam's Settings > Attachments shows those.",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "2hzlYhDXM",
+                 ":block/string": "0 mentions and deleting",
+                 ":block/order": 3
+                }
+               ],
+               ":block/uid": "OSQVEOc5N",
+               ":block/string": "{{[[table]]}}",
+               ":block/order": 2
+              }
+             ],
+             ":block/uid": "mvb2nxWBS",
+             ":block/string": "Local graphs",
+             ":block/heading": 2,
+             ":block/order": 10
+            },
+            {
+             ":block/children": [
+              {
+               ":block/uid": "h_zBAQmIc",
+               ":block/string": "Which unused files it can find",
+               ":block/order": 0
+              },
+              {
+               ":block/uid": "g5u_gkAg7",
+               ":block/string": "Roam doesn't let an extension list a graph's stored files. File Manager finds files by reading your blocks, when Roam starts and every ten minutes after that, and remembers on your device every file it has seen there. A file shows 0 mentions when it was seen in a block and no block holds it any more.",
+               ":block/order": 1
+              },
+              {
+               ":block/uid": "uJl1ssM8A",
+               ":block/string": "A PDF that one of Roam's PDF pages still shows isn't counted as unused, even when no block mentions it.",
+               ":block/order": 2
+              },
+              {
+               ":block/uid": "EaXXX9u7V",
+               ":block/string": "So a file that lost its block before File Manager was installed doesn't appear, and neither does one that was uploaded and removed again within a few minutes.",
+               ":block/order": 3
+              },
+              {
+               ":block/uid": "kiOT09vLR",
+               ":block/string": "Large graphs",
+               ":block/order": 4
+              },
+              {
+               ":block/uid": "ICYtme0-s",
+               ":block/string": "Finding the files means looking through the text of every block, and Roam waits while that happens. Measured in Roam's desktop app with 2,000 files: opening Files holds Roam for about 0.2 seconds on a graph of 20,000 blocks, 0.6 seconds at 100,000 and 0.8 seconds at 300,000. It happens when you open Files, and every ten minutes at a moment when you aren't typing or clicking.",
+               ":block/order": 5
+              },
+              {
+               ":block/uid": "R03HlBO-u",
+               ":block/string": "The look at your graph just before a delete was measured the same way on 300,000 blocks, 1,100 of them keeping something outside their text: 0.2 seconds for the blocks' text, a millisecond for the PDF pages, and 0.5 seconds for what blocks keep outside their text, read a hundred blocks at a time. Roam is held for 0.2 seconds at the longest.",
+               ":block/order": 6
+              },
+              {
+               ":block/uid": "pATlQSqlp",
+               ":block/string": "Files from other graphs",
+               ":block/order": 7
+              },
+              {
+               ":block/uid": "lXV7FSEnT",
+               ":block/string": "A file pasted in from another graph is listed, but it's stored with that graph. It can't be ticked or deleted from here.",
+               ":block/order": 8
+              },
+              {
+               ":block/uid": "QYKce7Sa6",
+               ":block/string": "Videos without a picture",
+               ":block/order": 9
+              },
+              {
+               ":block/uid": "Q348xgDZ_",
+               ":block/string": "A video's picture is made the first time the video is listed, and kept on your device. It needs your computer to be able to play the video: a video in a format it can't play (for example an iPhone's HEVC recording on a computer without HEVC support) keeps the video icon.",
+               ":block/order": 10
+              },
+              {
+               ":block/uid": "pMLhGLV4m",
+               ":block/string": "What's kept, and where",
+               ":block/order": 11
+              },
+              {
+               ":block/uid": "wN9BkGYC_",
+               ":block/string": "File sizes, upload dates, video pictures and the list of files File Manager has seen are kept on your device, so each computer you use builds its own. Nothing is written to your graph, and nothing is sent anywhere except to Roam's own file storage, to read a file's size and date and to delete the files you confirm. In a local graph it reads the files where Roam's desktop app shows them to Roam, for their sizes, and nothing leaves your computer.",
+               ":block/order": 12
+              }
+             ],
+             ":block/uid": "91xCNvI7Z",
+             ":block/string": "Good to know",
+             ":block/heading": 2,
+             ":block/order": 11
+            }
+           ],
+           ":block/uid": "MougY9S2a",
+           ":block/string": "File Manager",
+           ":block/heading": 1,
+           ":block/order": 0
+          }
+         ],
+         ":block/uid": "liYcGu_ye",
+         ":block/string": "[[Roam Depot Extensions]]",
+         ":block/order": 0
+        }
+       ],
+       ":block/uid": "pg7cE9mQY",
+       ":block/string": "[[December 3rd, 2026]]",
        ":block/order": 0
       }
      ],
@@ -94922,6 +95497,10 @@
   {
    ":node/title": ".ramp-up",
    ":block/uid": "aR-38SfVF"
+  },
+  {
+   ":node/title": "December 3rd, 2026",
+   ":block/uid": "12-03-2026"
   },
   {
    ":node/title": "March 27th, 2021",

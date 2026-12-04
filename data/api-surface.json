@@ -783,6 +783,12 @@
      "cljsArities": [],
      "variadic": false
     },
+    "list": {
+     "kind": "function",
+     "jsLength": 0,
+     "cljsArities": [],
+     "variadic": false
+    },
     "upload": {
      "kind": "function",
      "jsLength": 1,

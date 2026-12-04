@@ -66,6 +66,7 @@
   "depot.reloadDeveloperExtensions",
   "file.delete",
   "file.get",
+  "file.list",
   "file.upload",
   "moveBlock",
   "pull",
@@ -232,6 +233,15 @@
    ],
    "removed": [],
    "total": 149
+  },
+  {
+   "date": "2026-12-04",
+   "apiVersion": "1.1.5",
+   "added": [
+    "file.list"
+   ],
+   "removed": [],
+   "total": 150
   }
  ]
 }
