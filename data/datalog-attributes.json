@@ -1,16 +1,16 @@
 {
  "graph": "developer-documentation",
- "exportedAt": "2026-12-04T06:13:25.792Z",
+ "exportedAt": "2026-12-05T14:37:26.043Z",
  "attributes": [
   {
    "attr": ":attrs/lookup",
-   "entities": 422,
+   "entities": 423,
    "type": "number",
    "example": "5803"
   },
   {
    "attr": ":block/children",
-   "entities": 3040,
+   "entities": 3047,
    "type": "number",
    "example": "8626"
   },
@@ -22,25 +22,25 @@
   },
   {
    "attr": ":block/open",
-   "entities": 6192,
+   "entities": 6211,
    "type": "boolean",
    "example": "true"
   },
   {
    "attr": ":block/order",
-   "entities": 6177,
+   "entities": 6196,
    "type": "number",
    "example": "12"
   },
   {
    "attr": ":block/page",
-   "entities": 6176,
+   "entities": 6195,
    "type": "number",
    "example": "3966"
   },
   {
    "attr": ":block/parents",
-   "entities": 6177,
+   "entities": 6196,
    "type": "number",
    "example": "5803"
   },
@@ -52,19 +52,19 @@
   },
   {
    "attr": ":block/refs",
-   "entities": 2207,
+   "entities": 2213,
    "type": "number",
    "example": "8333"
   },
   {
    "attr": ":block/string",
-   "entities": 6272,
+   "entities": 6291,
    "type": "string",
    "example": "\"If callback provided, only removes watch with that callback\""
   },
   {
    "attr": ":block/uid",
-   "entities": 6853,
+   "entities": 6873,
    "type": "string",
    "example": "\"YcFQmdqgm\""
   },
@@ -82,13 +82,13 @@
   },
   {
    "attr": ":create/time",
-   "entities": 6474,
+   "entities": 6494,
    "type": "number",
    "example": "1619841442834"
   },
   {
    "attr": ":create/user",
-   "entities": 6473,
+   "entities": 6493,
    "type": "number",
    "example": "828"
   },
@@ -100,19 +100,19 @@
   },
   {
    "attr": ":edit/time",
-   "entities": 6936,
+   "entities": 6956,
    "type": "number",
    "example": "1785346614452"
   },
   {
    "attr": ":edit/user",
-   "entities": 6703,
+   "entities": 6723,
    "type": "number",
    "example": "828"
   },
   {
    "attr": ":entity/attrs",
-   "entities": 453,
+   "entities": 454,
    "type": "object",
    "example": "[[{\"source\":[\"uid\",\"P_2znWfDD\"],\"value\":[\"uid\",\"P_2znWfDD\"]},{\"source\":[\"uid\"…"
   },
@@ -136,31 +136,31 @@
   },
   {
    "attr": ":log/id",
-   "entities": 241,
+   "entities": 242,
    "type": "number",
    "example": "1671552971449"
   },
   {
    "attr": ":node/title",
-   "entities": 432,
+   "entities": 433,
    "type": "string",
    "example": "\"February 26th, 2026\""
   },
   {
    "attr": ":page/edit-nonce",
-   "entities": 432,
+   "entities": 433,
    "type": "string",
    "example": "\"BdToZgaT-\""
   },
   {
    "attr": ":page/edit-time",
-   "entities": 432,
+   "entities": 433,
    "type": "number",
    "example": "1615210312839"
   },
   {
    "attr": ":page/edit-user",
-   "entities": 432,
+   "entities": 433,
    "type": "number",
    "example": "828"
   },
@@ -172,9 +172,9 @@
   },
   {
    "attr": ":page/word-count",
-   "entities": 432,
+   "entities": 433,
    "type": "number",
-   "example": "24"
+   "example": "13622"
   },
   {
    "attr": ":restrictions/prevent-clean",

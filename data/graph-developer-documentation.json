@@ -1,6 +1,6 @@
 {
  "graph": "developer-documentation",
- "exportedAt": "2026-12-04T06:08:39.035Z",
+ "exportedAt": "2026-12-05T14:32:38.076Z",
  "transport": "backend-api",
  "shortcuts": [
   [
@@ -21469,6 +21469,10 @@
    ":block/uid": "3hNFejkW8"
   },
   {
+   ":node/title": "December 4th, 2026",
+   ":block/uid": "12-04-2026"
+  },
+  {
    ":node/title": "June 9th, 2022",
    ":block/uid": "06-09-2022"
   },
@@ -32033,8 +32037,147 @@
           }
          ],
          ":block/uid": "I7uGmS9BF",
-         ":block/order": 2,
+         ":block/order": 3,
          ":block/string": "`roamAlphaAPI.file.delete`"
+        },
+        {
+         ":block/children": [
+          {
+           ":block/refs": [
+            {
+             ":block/uid": "dSAi8APjS"
+            }
+           ],
+           ":block/children": [
+            {
+             ":block/uid": "-DzxaI6va",
+             ":block/order": 0,
+             ":block/string": "List the files uploaded to the open graph, newest first."
+            },
+            {
+             ":block/uid": "MvkafiMlR",
+             ":block/order": 1,
+             ":block/string": "Shipping with the next web release."
+            },
+            {
+             ":block/uid": "vEfzyn0w3",
+             ":block/order": 2,
+             ":block/string": "Files whose upload never finished are left out."
+            },
+            {
+             ":block/children": [
+              {
+               ":block/uid": "L1_dvnl_N",
+               ":block/order": 0,
+               ":block/string": "On a local graph in the web app the promise rejects."
+              },
+              {
+               ":block/uid": "hyrA3tMrU",
+               ":block/order": 1,
+               ":block/string": "On a desktop app too old to list files the promise rejects, asking to update the app."
+              }
+             ],
+             ":block/uid": "l0rbSXkFN",
+             ":block/order": 3,
+             ":block/string": "Works on local graphs in the desktop app, where it lists the graph's files on disk."
+            }
+           ],
+           ":block/uid": "khI27bkKo",
+           ":block/order": 0,
+           ":block/string": "Description::"
+          },
+          {
+           ":block/refs": [
+            {
+             ":block/uid": "w2TkzJeTV"
+            }
+           ],
+           ":block/children": [
+            {
+             ":block/children": [
+              {
+               ":block/refs": [
+                {
+                 ":block/uid": "I7uGmS9BF"
+                }
+               ],
+               ":block/children": [
+                {
+                 ":block/refs": [
+                  {
+                   ":block/uid": "U7bUNdf6O"
+                  }
+                 ],
+                 ":block/uid": "fLEU05n49",
+                 ":block/order": 0,
+                 ":block/string": "Hosted graph: a firebase storage url, also accepted by ((U7bUNdf6O))"
+                },
+                {
+                 ":block/refs": [
+                  {
+                   ":block/uid": "U7bUNdf6O"
+                  }
+                 ],
+                 ":block/uid": "RHbD17PPM",
+                 ":block/order": 1,
+                 ":block/string": "Local graph: a `local-asset://` url of the open graph, which ((U7bUNdf6O)) does not accept"
+                }
+               ],
+               ":block/uid": "8nyNWCo_P",
+               ":block/order": 0,
+               ":block/string": "`url` (string): the file's url, accepted by ((I7uGmS9BF))"
+              },
+              {
+               ":block/uid": "5BamwRkgE",
+               ":block/order": 1,
+               ":block/string": "`filename` (string): the original file name on a hosted graph; the stored name (file id plus extension) on a local graph"
+              },
+              {
+               ":block/uid": "QzUHAbgRC",
+               ":block/order": 2,
+               ":block/string": "`mimetype` (string): the file's type, null when unknown"
+              },
+              {
+               ":block/uid": "8EJReaYBz",
+               ":block/order": 3,
+               ":block/string": "`size` (number): size in bytes"
+              },
+              {
+               ":block/uid": "PonVNgl2b",
+               ":block/order": 4,
+               ":block/string": "`uploadTime` (number): upload time in epoch ms on a hosted graph; the file's last-modified time on a local graph"
+              }
+             ],
+             ":block/uid": "lU64wAnda",
+             ":block/order": 0,
+             ":block/string": "Promise resolving to an array of `{url, filename, mimetype, size, uploadTime}`"
+            }
+           ],
+           ":block/uid": "3efd63M0q",
+           ":block/order": 1,
+           ":block/string": "Return::"
+          },
+          {
+           ":block/refs": [
+            {
+             ":block/uid": "YSuAc1n3V"
+            }
+           ],
+           ":block/children": [
+            {
+             ":block/uid": "je_HERIWp",
+             ":block/order": 0,
+             ":block/string": "```javascript\nawait roamAlphaAPI.file.list()\n// =>\n[{url:        \"https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/...\",\n  filename:   \"image.png\",\n  mimetype:   \"image/png\",\n  size:       127716,\n  uploadTime: 1793198984434},\n ...]```"
+            }
+           ],
+           ":block/uid": "euvL0dBql",
+           ":block/order": 2,
+           ":block/string": "Example::"
+          }
+         ],
+         ":block/uid": "1YO1QR53u",
+         ":block/order": 2,
+         ":block/string": "`roamAlphaAPI.file.list`"
         }
        ],
        ":block/uid": "O_LlivVFD",

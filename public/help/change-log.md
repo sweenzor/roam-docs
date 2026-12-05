@@ -4,6 +4,664 @@
 
 ### **New Changes**
 
+- [[December 4th, 2026]]
+  - [[Roam Depot Extensions]]
+    - **Roam Task Status Tags**
+      - Roam Task Status Tags adds workflow statuses to Roam TODOs while keeping Roam's native `{{[[TODO]]}}` and `{{[[DONE]]}}` checkboxes intact. Each status is stored as a single `#[[task-status/<Name>]]` tag on the task line, so Roam queries, backlinks, and exports continue to work. Unchecked checkboxes show a color-and-shape icon in your choice of five styles and four sizes, and checked tasks return to your Roam theme.
+      - ```plain text
+        {{[[TODO]]}} #[[task-status/Active]] Call landlord about repairs```
+      - ![Task Status Tags statuses in light mode](https://raw.githubusercontent.com/Svyk/Roam-Task-Status-Tags/master/docs/images/statuses-light.png)[🔗](https://raw.githubusercontent.com/Svyk/Roam-Task-Status-Tags/master/docs/images/statuses-light.png)
+      - ![Task Status Tags statuses in dark mode](https://raw.githubusercontent.com/Svyk/Roam-Task-Status-Tags/master/docs/images/statuses-dark.png)[🔗](https://raw.githubusercontent.com/Svyk/Roam-Task-Status-Tags/master/docs/images/statuses-dark.png)
+      - ![Task Status Tags checkbox styles](https://raw.githubusercontent.com/Svyk/Roam-Task-Status-Tags/master/docs/images/styles.png)[🔗](https://raw.githubusercontent.com/Svyk/Roam-Task-Status-Tags/master/docs/images/styles.png)
+      - **Quick Start**
+        - Open any block with a `{{[[TODO]]}}` checkbox.
+        - Type `/task status: Active` or run `Task Status: Set Active` from the command palette.
+        - Hover or focus the styled checkbox to reveal its status label in the left gutter.
+        - Click the revealed label (or press `Enter` / `Alt+ArrowDown`) to open the chooser, then press `1` to `9` to pick a status or `0` to clear it.
+        - Open Settings… at the bottom of the chooser (or run `Task Status: Open settings`) to pick a theme, choose a checkbox style and size with live preview, toggle Animate status changes or Animate status icons, or add optional extras one by one from the More statuses gallery.
+      - **Checkbox Styles & Effects**
+        - Glass (default): translucent frosted icon tiles with colored gradient strokes, soft outer glow, and per-status silhouettes.
+        - Outline: colored border and subtle tinted wash with a centered status glyph, unchanged from v0.14.0 for built-in statuses.
+        - Solid: saturated app-icon tiles with vivid top-to-bottom gradients, crisp inner highlights, and contrast-matched glyphs.
+        - Minimal: bare, evenly sized vector status glyphs with no box or glow and a soft tinted wash on hover.
+        - Sticker: opaque die-cut vinyl tiles with a 1.5px paper rim (warm off-white on dark themes, white with a soft drop shadow on light themes), stable per-block tilt, hover straighten-and-lift, and a slap landing animation on status change.
+        - Checkbox size: `Compact` (14px, Roam's own), `Medium` (16px, default), `Large` (18px), and `Extra large` (20px) scale status tiles, plain TODOs, and DONE boxes together while keeping a steady 7px gap to text and unchanged 29px line height.
+        - Eleven extra statuses: opt-in one at a time via the visual More statuses gallery in settings (with an Add all shortcut) for Important, Starred, Discuss, Billable, Bug, Draft, Deadline, Kawaii, Flower, Sun, and Moon.
+        - Animate status icons: subtle looping ambient motion on Glass, Solid, and Minimal icons, plus Sticker hover straighten/lift and slap landing; on by default and disabled under reduced motion, forced colors, and print.
+        - Transition bursts: per-status particle bursts drawn on a lightweight canvas when this extension sets or changes an unchecked status in Glass, Solid, or Minimal (Outline keeps its CSS pop; Sticker uses its slap landing).
+        - Works with or without Better Tasks. Without Better Tasks, status tags, checkbox styles, ambient icon motion, transition bursts, the chooser, the episode counter, and the Watching now panel work directly on Roam blocks. When Better Tasks is installed, status writes route through Better Tasks, repeating tasks reset their status on the next occurrence, and Waiting or In Review can set a follow-up due date.
+      - **AI agents and other extensions**
+        - Task Status Tags registers five AI agent tools (`list_statuses`, `get_task_status`, `list_tasks`, `status_counts`, `set_task_status`) through Roam's `extensionAPI.ai.addTool` API so connected agents can inspect tasks and update statuses safely through the same Better Tasks router and activity log as the chooser. Toggle them in settings under Let AI agents read and set statuses. Other Roam extensions can also query tasks and counts, inspect blocks, and render live status icons through `window.RoamTaskStatusTags`. See [docs/agent-guide.md](https://github.com/Svyk/Roam-Task-Status-Tags/blob/6b341277975b05ff31eecb953f271998f34dbfd3/docs/agent-guide.md) for tool IDs, Local API examples, and API usage.
+      - **Credits**
+        - Roam Task Status Tags was created by [Harpreet Singh Chima](https://github.com/harpreetchima). The original extension is [harpreetchima/Roam-Task-Status-Tags](https://github.com/harpreetchima/Roam-Task-Status-Tags), and the core design is his: Roam's own TODO and DONE stay in charge, each task carries one managed `#[[task-status/<Name>]]` tag, the status list is configurable, and a chooser and commands change the tag while leaving the rest of the block alone. This repository is a fork that builds on that work.
+        - The status icon artwork, Glass / Solid / Minimal preset styles, ambient icon animations, transition bursts, and chooser picker styling are adapted from [BetterTask for Thymer](https://github.com/imhalid/thymer-plugins/tree/main/plugins/better-task) by imhalid.
+      - **Key Idea**
+        - TODO remains TODO, so Roam's native TODO/DONE behavior and TODO queries still work.
+        - Status is stored only as a namespaced Roam tag: `#[[task-status/<Name>]]`.
+        - Unnamespaced tags like `#[[Active]]` and old macro-style statuses are not managed by this extension.
+        - Statuses are configurable in the extension settings.
+        - Behavior & Status-aware Checkboxes
+      - **Behavior**
+        - The recommended Checkbox only — reveal on intent mode keeps task lines quiet at rest: only the status-aware native checkbox and task text are visible.
+        - Hover or focus that checkbox to reveal a compact status control in the quiet gutter left of the current block bullet. Click it, or press `Enter` / `Alt+ArrowDown` on the focused checkbox, to open the full chooser in the same gutter without covering task text.
+        - Each chooser row displays its full-size status icon in one aligned column under small-caps group headings, with bold names, muted `1` to `9` shortcut hints at the right, Remove status (`0`), Watching now…, Settings… (when Roam's Depot settings API is available), and a one-line keyboard footer hint.
+        - Owned unchecked checkboxes give a quick hover lift and active press (transform only), looping ambient icon motion in Glass / Solid / Minimal (toggleable under Animate status icons), and per-status canvas transition bursts (or CSS pop in Outline) when this extension sets or changes a status (toggleable under Animate status changes).
+        - Shift+click the revealed control to remove the status while keeping TODO.
+        - Ordinary checkbox click and `Space` remain Roam's native complete/reopen interactions.
+        - Checkbox + status pill mode keeps the persistent v0.4-style label and its click/Shift+click interactions.
+        - Unchecked Alert tasks use a brief two-beat attention halo followed by a long quiet interval. The effect can be disabled in settings.
+        - TODO/DONE remains authoritative. Status edits never complete or reopen an existing task.
+        - Completing a task preserves its last status tag; remove it explicitly when desired.
+        - Better Tasks-owned tasks route status writes through `window.betterTasks.v2`.
+        - Ambiguous or legacy Better Tasks ownership fails closed instead of performing a raw write.
+        - Selected-block commands apply to the selected blocks only.
+        - Status editing is token-aware: it changes the managed TODO/status prefix and preserves the rest of the block text as much as possible.
+      - **Status-aware Checkboxes**
+        - Task Status Tags gives the exact native checkbox beside a managed status a compact color-and-shape treatment. The checkbox is still Roam's real checkbox: this feature does not replace it, intercept it, or create another completion state.
+        - {{[[table]]}}
+          - Status
+            - Light mode, unchecked
+              - Dark mode, unchecked
+                - Checked
+          - Active
+            - Darkened teal outline + centered play symbol
+              - Teal outline + centered play symbol
+                - Native theme checkmark
+          - Waiting
+            - Darkened amber outline + centered pause symbol
+              - Amber outline + centered pause symbol
+                - Native theme checkmark
+          - In Review
+            - Darkened sky-blue outline + centered half-filled circle
+              - Sky-blue outline + centered half-filled circle
+                - Native theme checkmark
+          - Holding
+            - Darkened slate dashed outline + centered stop symbol
+              - Slate dashed outline + centered stop symbol
+                - Native theme checkmark
+          - Incubating
+            - Violet dotted outline + centered ring
+              - Adjusted violet dotted outline + centered ring
+                - Native theme checkmark
+          - Alert
+            - Rose strong outline + centered exclamation mark
+              - Rose strong outline + centered exclamation mark
+                - Native theme checkmark
+          - Cancelled
+            - Charcoal outline + centered X
+              - Lightened slate outline + centered X
+                - Native theme checkmark
+          - Series
+            - Fuchsia outline + centered TV
+              - Fuchsia outline + centered TV
+                - Native theme checkmark
+          - Movie
+            - Darkened orange outline + centered clapperboard
+              - Orange outline + centered clapperboard
+                - Native theme checkmark
+          - Watching
+            - Darkened green outline + centered disc with play triangle
+              - Green outline + centered disc with play triangle
+                - Native theme checkmark
+          - Watchlist
+            - Pink outline + centered bookmark
+              - Pink outline + centered bookmark
+                - Native theme checkmark
+          - Upcoming
+            - Azure outline + centered calendar
+              - Azure outline + centered calendar
+                - Native theme checkmark
+          - Rewatch
+            - Darkened lime outline + centered loop arrows
+              - Lime outline + centered loop arrows
+                - Native theme checkmark
+          - Dropped
+            - Rust-brown outline + centered eject symbol
+              - Lightened tan outline + centered eject symbol
+                - Native theme checkmark
+          - Custom status
+            - Contrast-adjusted configured hue + centered diamond
+              - Contrast-adjusted configured hue + centered diamond
+                - Native theme checkmark
+        - When a task is checked, the workflow glyph disappears completely and the active Roam/Svy Theme completion fill and checkmark become authoritative. Its retained status is still available by hovering or focusing the checkbox; persistent-pill mode keeps the label visible instead.
+        - Checkbox accents are derived separately for light and dark surfaces with a minimum 3.2:1 contrast target. Svy Theme users get its public surface and focus tokens; bare Roam and other themes use safe fallbacks. Reduced-motion and forced-colors modes are supported.
+        - The reveal control and chooser are portaled so Roam cannot clip them, but they resolve the current block's own bullet from DOM structure and open entirely to its left whenever the available gutter can contain them. On a narrow viewport—or when a long custom status name makes the chooser too wide—they fall back above or below and remain clamped on screen. The chooser consumes Svy Theme's public overlay, border, hover, selected, text, accent, radius, and font tokens; complete light/dark fallbacks keep it usable without Svy Theme. This positioning and hover path performs no graph reads.
+        - Status pills use their own paired light/dark palette with at least 4.8:1 text contrast. The small pill marker repeats the checkbox cue (play, pause, stop, ring, exclamation, X, diamond, or one of the media/extra glyphs), making statuses readable by shape as well as color. Dark base colors such as Cancelled are automatically lightened on Svy Theme's dark canvas without changing the configured hue used in light mode.
+        - **Alert beacon**
+          - Alert is intentionally more noticeable than the other workflow states without becoming a constant strobe. The exact unchecked Alert checkbox pulses twice during the first 1.25 seconds of a 5.2-second cycle, then remains quiet. In persistent-pill mode the certified Alert pill repeats the same rhythm. The hover/focus status control stays static so revealing or using it never starts another animation.
+          - The beacon is enabled by default under Task Status Tags → Animate Alert status. Turning it off changes presentation only and performs no graph writes. Checked tasks never pulse, and the animation is disabled automatically for `prefers-reduced-motion`, forced-colors mode, and print. Query results, later-prose Alert references, ambiguous renders, and other unowned tags never receive animation ownership. Roam's native `rm-todo` / `rm-done` state gates the pulse directly in CSS: Task Status Tags installs no checkbox completion listener and runs no JavaScript when the task is completed or reopened. Hover/focus reads only the already-certified checkbox annotation, never the graph; every eventual status write still performs its own fresh graph precondition.
+        - **Quiet display without losing query power**
+          - Checkbox-only mode changes presentation only. A Waiting task still stores exactly:
+          - ```plain text
+            {{[[TODO]]}} #[[task-status/Waiting]] Call supplier```
+          - The namespaced page reference remains available to Roam queries, backlinks, search, exports, and Better Tasks. The raw token is visible while editing. The plugin hides only the exact rendered managed-prefix tag after it has successfully styled the exact sibling checkbox; later-prose tags, ambiguous renders, and query results without a proven checkbox remain visible.
+          - Default Statuses & Usage
+      - **Default Statuses**
+        - Active
+        - Waiting
+        - In Review
+        - Holding
+        - Incubating
+        - Alert
+        - Cancelled
+        - Media statuses, listed after the task statuses:
+          - Series
+          - Movie
+          - Watching
+          - Watchlist
+          - Upcoming
+          - Rewatch
+          - Dropped
+        - Optional extra statuses (add via Add more statuses in settings):
+          - Important (exclamation badge)
+          - Starred (star orb)
+          - Discuss (speech bubble)
+          - Billable (coin)
+          - Bug (beetle)
+          - Draft (pencil)
+          - Deadline (hourglass)
+          - Kawaii (blushing face with heart)
+          - Flower (blossom)
+          - Sun (sunburst)
+          - Moon (crescent moon)
+        - Default order:
+        - ```plain text
+          Active -> Waiting -> In Review -> Holding -> Incubating -> Alert -> Cancelled -> Series -> Movie -> Watching -> Watchlist -> Upcoming -> Rewatch -> Dropped```
+        - Click-to-cycle and `Task Status: Cycle` walk the task statuses only; media and extra statuses are set from the chooser (shown under group headings), slash commands, or the palette. A status you add yourself named Series, Movie, Watching, Watchlist, Upcoming, Rewatch, Dropped, Important, Starred, Discuss, Billable, Bug, Draft, Deadline, Kawaii, Flower, Sun, or Moon gets the matching glyph by name, keeps its own key and colour, and is left out of click-to-cycle.
+        - You can add, rename, delete, and reorder statuses in settings.
+      - **Usage**
+        - Slash commands:
+          - Type `/` and pick `task status: <StatusName>`.
+        - Command palette and Roam hotkeys:
+          - `Task Status: Set <StatusName>`
+          - `Task Status: Cycle`
+          - `Task Status: Remove`
+          - `Task Status: Watching now`
+          - `Task Status: Open settings` (shown when Roam's Depot settings API is available)
+        - Block context menu:
+          - Right click a TODO block -> `Plugins -> Task Status: Set ...`
+        - Selected blocks:
+          - Select multiple blocks in Roam, then use a `Task Status: Set ...` command, multiselect context menu command, or the status chooser.
+          - The command palette supports Roam individual multiselect and drag/blue multiselect.
+        - Better Tasks Integrations (Repeating Tasks & Follow-up Dates)
+      - **Repeating Better Tasks tasks**
+        - When Better Tasks creates the next occurrence of a repeating task, the new task starts with no status. Better Tasks copies the completed task's text, so the old `task-status/<Name>` tag would otherwise come along.
+          - Media statuses (Series, Movie, Watching, Watchlist, Upcoming, Rewatch, Dropped) carry over by default. Edit the setting `Statuses kept on the next repeat` (comma-separated, any case; empty means nothing carries over).
+          - The tag is removed with one write through Better Tasks' own `requestStatusTag`. The completed task is never touched.
+          - Requires Better Tasks v2; without it nothing is written.
+          - Only a block born with the tag that also carries Better Tasks' series props is touched. A task you type yourself keeps its status.
+      - **Follow-up date for Waiting and In Review**
+        - Pick Waiting or In Review in the status chooser on an open Better Tasks task, and the chooser asks when to check back.
+          - Choices: Tomorrow, In 3 days, Next week, a date field with Set, and Skip.
+          - The date becomes the task's Better Tasks due date (`BT_attrDue`, or whatever due attribute you set in Better Tasks). It is written through Better Tasks' own `bt_modify`, which changes the existing due block in place (same uid), uses your Better Tasks date format, and logs the change in its activity log.
+          - If the task already has a due date, the first choice is Keep due . Any other choice replaces it.
+          - A repeating task says so in the prompt: a new date moves the series' due date.
+          - Picking Waiting on a task that is already Waiting still asks.
+          - A due date stored under one of Better Tasks' due aliases gets no prompt: Better Tasks would add a second due block instead of changing it.
+          - Skip, Keep, Escape, or a click outside write nothing more. The status is already set.
+          - Arrow keys move, Enter picks, Escape cancels. Roam's shortcuts do not fire while the prompt has focus.
+          - Only from the chooser, only for one task at a time, and only when Better Tasks is present. A DONE task, a plain block, or several selected blocks get no prompt.
+          - Turn it off with the setting `Ask for a follow-up date on Waiting / In Review`.
+        - Episode Counter & Watching Now View
+      - **Episode counter for Series, Watching and Rewatch**
+        - A task whose status is Series, Watching or Rewatch (open or done) shows a small counter such as `S2E5` right after its status.
+          - Click, Enter or Space: next episode. The first click on a task that has no counter creates `S1E1`.
+          - Alt-click, right-click, Shift+F10 or the ContextMenu key: a menu with Next episode, New season (season + 1, episode 1), and season (S) and episode (E) fields with Set. Escape or a click outside writes nothing.
+          - Before first use the counter is a single small `+` that appears when you hover the row (faintly visible all the time on touch screens). It takes no width (the `+` sits in the space after the status), so a task that never uses it looks as before and nothing shifts.
+          - The value is a plain child block of the task: `Episode:: S2E5`, created only the first time you use the counter. Edit it by hand and the counter follows. Extra lines under the first line are kept; only the first line's value changes. A value that is not `S<number>E<number>`, or two `Episode::` blocks on one task, shows `?` and is never overwritten.
+          - Better Tasks has no API for custom attributes, so this one block is written directly: created, or changed in place (same uid). Better Tasks attributes and the task text are never touched.
+          - Each change adds one line to the task's existing Better Tasks activity log (`episode → S2E6`). It never creates a log and never repeats a line.
+          - Fast double clicks count twice. A write that cannot be confirmed puts the counter back to what the graph says.
+      - **Watching now view**
+        - A read-only panel that lists open tasks grouped by status.
+          - Open it with the command palette entry `Task Status: Watching now` (toggles it), or the chooser item `Watching now…` under Remove status.
+          - It sits at the top of Roam's right sidebar, opening the sidebar if needed. Closing the sidebar closes the view; if the view opened the sidebar and no other window is there, closing the view closes the sidebar again. If the sidebar cannot be used it floats at the right edge.
+          - Filter Media (default), Tasks or All, kept for the session. Order is by status name: Watching, Watchlist, Upcoming, Series, Rewatch, other media statuses, Dropped last; Alert first and Cancelled last among task statuses. Empty groups are hidden; the most recently edited task comes first.
+          - Each row shows the status icon, the task text, and the episode (`S2E5`) when the task has an `Episode::` block. An unreadable or duplicate `Episode::` shows `?`.
+          - Rows act like a block ref (not a native `((ref))`, so no hover preview): click opens the task, Shift+click or Shift+Enter opens it in the sidebar below the panel. Links inside the text work as in Roam. Escape closes the view, and Roam's shortcuts do not fire while it has focus.
+          - It follows Roam's light or dark theme.
+          - It never writes to the graph and does not list DONE tasks.
+          - It refreshes on status changes made through this extension and on episode clicks. Edits typed by hand, or completing a task in Roam, show after Refresh or reopening (no polling).
+          - A panel docked in the right sidebar, not a query page: nothing is added to your graph, and the order, episode and filter are not tied to a query block.
+        - Settings
+      - **Settings**
+        - Open `Settings -> Extensions -> Task Status Tags`, pick Settings… at the bottom of the chooser, or run `Task Status: Open settings` from the command palette.
+          - `Theme` matches your Roam theme (`Follow Roam`, default) or forces `Light` or `Dark`.
+          - `Checkbox style` selects `Outline`, `Glass` (default), `Solid`, `Minimal`, or `Sticker`, with a live Style preview strip underneath showing every active status.
+          - `Checkbox size` selects `Compact` (14px), `Medium` (16px, default), `Large` (18px), or `Extra large` (20px) and applies to every task checkbox so text stays lined up.
+          - `Style native checkboxes by task status` turns checkbox decoration on or off without changing status pills or graph data.
+          - `Status label display` chooses between Checkbox only — reveal on intent (recommended) and Checkbox + status pill. If checkbox styling is disabled, labels automatically remain visible.
+          - `Animate Alert status` toggles the attention pulse on unchecked Alert tasks.
+          - `Animate status changes` (on by default) toggles the canvas transition burst in Glass / Solid / Minimal (or CSS pop in Outline; slap landing in Sticker) played when this extension sets or changes an unchecked task's status.
+          - `Animate status icons` (on by default) toggles subtle looping ambient motion on status icons in Glass, Solid, and Minimal, and hover/slap motion in Sticker (disabled under reduced motion, forced colors, and print, and always off in Outline).
+          - `Ask for a follow-up date on Waiting / In Review` (on by default) turns the follow-up date prompt on or off (needs Better Tasks).
+          - `Let AI agents read and set statuses` (on by default) offers read and status-change tools to AI agents connected to this graph, using the same checks and routing as the chooser.
+          - `Statuses kept on the next repeat` lists the statuses that carry over to the next occurrence of a repeating Better Tasks task. Every other status is removed from the new occurrence.
+        - Statuses:
+          - Add a custom status, or click any chip in the More statuses gallery (or Add all) to add from the eleven optional extra statuses.
+          - Edit a status name.
+          - Drag the handle to reorder statuses.
+          - Use the row action menu (`...`) to delete a status.
+          - Use the inline `Base` and `Text` swatches beside each preview pill to edit colors.
+          - Preview pills update immediately while you choose colors; the check saves the change, and the X restores the saved colors.
+          - When renaming, `Yes` renames the existing `task-status/<Old>` page to `task-status/<New>`. `No` changes the configured status name without aliasing the old tag.
+          - Deleting a status removes it from commands, chooser, and styling. Existing tags remain in the graph as ordinary Roam tags.
+          - `Reset colors` returns all statuses to their built-in defaults.
+        - Hotkeys note:
+          - Roam binds hotkeys to command labels. If you rename a status, you may need to re-bind that `Task Status: Set ...` hotkey.
+        - Public API
+      - **Public API**
+        - Other extensions can call the frozen `window.RoamTaskStatusTags` object (`apiVersion` 1). It is installed with the extension and removed on unload only when the global is still this object.
+        - {{[[table]]}}
+          - Member
+            - Call
+              - Result
+          - `apiVersion`
+            - —
+              - `1`
+          - `features`
+            - —
+              - Frozen array of additive capability names (`["statusOfBlock", "tasks", "counts", "renderIcon", "aiTools"]`).
+          - `statuses`
+            - `statuses()`
+              - Frozen array of `{ key, name, tag, glyph, group, inCycle, light: { base, text }, dark: { base, text } }`. Re-reads settings on every call, so rename, recolour, and reorder show up without a reload. `group` is `"task"`, `"media"`, or `"extra"`, and `inCycle` is true when click-to-cycle visits the status. Colours are the pill colours. `glyph` is the checkbox shape id: a built-in one, `custom`, media (`series`, `movie`, `watching`, `watchlist`, `upcoming`, `rewatch`, `dropped`), or extra (`important`, `starred`, `discuss`, `billable`, `bug`, `draft`, `deadline`, `kawaii`, `flower`, `sun`, `moon`).
+          - `statusOf`
+            - `statusOf(blockString)`
+              - The status display name, or `null` when the string has no managed status tag.
+          - `statusOfBlock`
+            - `statusOfBlock(uid)`
+              - Promise of `{ found, isTask, done, status }`. `isTask` is true only for a leading TODO/DONE macro. Never throws.
+          - `tasks`
+            - `tasks({ status?, includeDone?, limit? })`
+              - Promise of `{ tasks: [{ uid, text, status, done, page }], truncated }`. Queries tasks carrying a configured status (`limit` clamps to 1..200, default 50). Rejects on an unknown status name with the valid names listed.
+          - `counts`
+            - `counts({ includeDone? })`
+              - Promise of `{ counts: { <Name>: n }, total }` for every configured status (zeros included).
+          - `renderIcon`
+            - `renderIcon(element, name)`
+              - Renders the live styled status icon inside `element` and returns a cleanup function that removes only what was added. Unknown names or non-elements return a no-op cleanup. All live icons are also removed on unload.
+          - `setStatus`
+            - `setStatus(uid, nameOrNull)`
+              - Promise of `{ status, didWrite, reason? }`. `name` is the display name (`"Waiting"`, `"In Review"`); `null` clears the tag.
+          - `cycle`
+            - `cycle(uid)`
+              - Promise of the same result shape.
+          - `addEventListener`
+            - `addEventListener("change" | "statuses", callback)`
+              - Callback receives the event detail.
+          - `removeEventListener`
+            - `removeEventListener(type, callback)`
+              - Removes that callback.
+        - `status` is `"updated"`, `"rejected"`, `"unknown"`, `"conflict"`, `"not-updated"`, or `"unchanged"`. `didWrite` is true only for `"updated"`. Writes go through the same certified path as the command palette, and a Better Tasks task is handed to `window.betterTasks.v2.requestStatusTag`. This extension still owns that routing.
+        - On a Better Tasks task an `"updated"` result also carries `activity: { recorded, reason }`. Better Tasks' `requestStatusTag` changes the task string but records nothing in the task's `**Activity log**`, so after a certified write this extension appends one line in Better Tasks' own shape (`2026-10-04 15:29 — status → Waiting`, or `status removed`, with `bt` event props, `source: "task-status-tags"`, in a single `block.create` call so the line and its props are one write and one undo step). It writes only into an activity-log container Better Tasks already created, never creates one (`reason: "no-activity-log"`), skips an identical trailing line (`"duplicate"`), and stands down as soon as Better Tasks returns its own `activity` field from `requestStatusTag`. A failed append never changes `status` or `didWrite`.
+        - Window events, with detail `{ apiVersion: 1 }`:
+          - `roam-task-status-tags:ready` when the global is installed.
+          - `roam-task-status-tags:unload` when the extension unloads.
+        - API events:
+          - `"change"` after a committed status write: `{ apiVersion, uid, name, status: "updated" }`. `name` is `null` when the tag was removed.
+          - `"statuses"` after a status rename, recolour, or reorder. Call `statuses()` again to re-render.
+        - ```plain text
+          window.addEventListener("roam-task-status-tags:ready", async () => {const api = window.RoamTaskStatusTags;const waiting = api.statuses().find((row) => row.name === "Waiting");api.addEventListener("statuses", () => {// Names, colours, or order changed. Read api.statuses() again.});await api.setStatus(uid, "Waiting");await api.setStatus(uid, null);console.log(waiting.glyph, waiting.light, waiting.dark);});```
+        - Install (Developer Extension)
+    - **Gingko Writing**
+      - Gingko Writing turns the main Roam outline into a horizontal writing workspace. The page title appears in the first column; top-level blocks sit to its right, followed by their children. Block editing stays in Roam's own editor.
+      - **See the difference**
+        - The same page and custom theme, before and after enabling Gingko Writing. The page text in the screenshots contains an older version label; the plugin version is 1.1.9.
+        - Before — standard Roam outline
+        - ![Standard Roam outline](https://raw.githubusercontent.com/DelmarHuang/roam-gingko-writing/main/docs/before.png)[🔗](https://raw.githubusercontent.com/DelmarHuang/roam-gingko-writing/main/docs/before.png)
+        - After — horizontal writing workspace
+        - ![Gingko Writing horizontal workspace](https://raw.githubusercontent.com/DelmarHuang/roam-gingko-writing/main/docs/after.png)[🔗](https://raw.githubusercontent.com/DelmarHuang/roam-gingko-writing/main/docs/after.png)
+      - **1. Layout and focus**
+        - Horizontal hierarchy: successive outline levels occupy successive columns.
+        - Editable page-title column: the native page title sits to the left of the top-level blocks. A small `Page title` label distinguishes it from ordinary content. Editing it renames the page through Roam's native title editor.
+        - Simplified title styling: while this mode is active, the plugin suppresses title decorations, pseudo-elements and extra title-container elements, and normalizes title typography. It removes these overrides on exit. Highly unusual theme markup may still need a compatibility adjustment.
+        - Theme-derived colors: backgrounds and text colors come from the existing page. There is no fixed blue canvas.
+        - No native hierarchy guide lines: the vertical `rm-multibar` guides are hidden in transformed columns; draggable bullets remain available.
+        - Continuous sibling groups: children of the same parent share one background surface. Ordinary blocks have no individual frames; the selected branch uses the same theme-derived paper color as the floating toolbar.
+        - Connected branches: selected cards and their child groups meet at their shared edge when visible spans overlap. Ancestors use a context shade and unrelated groups retain separate surfaces.
+        - Branch highlighting: only the current block and its actual descendants use the bright surface. Ancestors, siblings and unrelated branches are dimmed. Other branches use a subdued group surface and adjustable text opacity; their bullets remain reachable. For example, when B owns 4 and 5, children of A and C are not highlighted as B's children.
+        - Compact groups: adjacent cards and groups meet without spacer rows. Theme-derived surface shading distinguishes branches; current and descendant surfaces share the same paper color and one rounded outer contour.
+        - Writing focus: the selected block/caret is positioned around the vertical center as you edit.
+        - Stable horizontal position: moving between siblings keeps the current column position, whether or not the next block has children.
+        - Independent column browsing: vertical wheel/touch movement scrolls the column under the pointer. Parent and neighboring columns keep their positions. Horizontal trackpad movement or Shift + wheel browses across columns. Typing or explicit focus/navigation resumes automatic positioning.
+        - Long child groups: groups taller than the comfortable reading area start near their parent, keeping their first child visible rather than centering the entire group.
+        - Column sizing: columns adapt to viewport width and hierarchy depth. `Alt + mouse wheel` adjusts column width for the current session.
+        - Side margins: adjustable breathing room on both sides of the workspace.
+        - Zen Mode integration: entering Gingko requests Roam's Zen Mode; leaving requests exit from Zen Mode too. The plugin uses the native command when available, with the usual shortcut chord as a fallback.
+      - **2. Entry points and commands**
+        - One top-bar icon: click to enter or leave Gingko Writing. There is no separate top-bar download icon.
+        - Double-click the icon: open settings. Right-click provides the same settings shortcut.
+        - Command palette: only two commands are registered:
+          - `Gingko Writing: Toggle`
+          - `Gingko Writing: Settings`
+        - Custom shortcut: find `Gingko Writing: Toggle` under Roam Settings → Hotkeys and assign a shortcut. No default key combination is reserved.
+        - Single-click is delayed briefly so it can be distinguished from double-click.
+      - **3. Editing and keyboard navigation**
+        - **Native editing**
+          - Click block text to edit with Roam's native editor; double-click is not required.
+          - Native block text, references and ordinary editing remain in the existing outline DOM. The plugin does not copy your graph into a separate editor.
+          - Enter: creates the next sibling. At the end of a parent that has children, the plugin explicitly creates a sibling instead of entering that parent's child list. Other Enter behavior, including text splitting, is left to Roam.
+          - Tab / Shift+Tab: native indent/outdent behavior is retained. A Tab immediately following the plugin-handled Enter is queued while the new sibling is being created, so it can be indented beneath the preceding block.
+          - Shift+Enter: native line-break behavior is retained.
+          - Newly created or selected blocks are focused through Roam's focus API, and the plugin checks that the actual target editor has received focus.
+          - Composition input and modifier-key combinations are not treated as ordinary navigation keys.
+        - **Up and down**
+          - Up / Down: move normally through visual lines inside the current block, including soft-wrapped text. Only an additional Up on the first line or Down on the last line switches to the previous or next sibling under the same parent. Up enters the previous block at its end; Down enters the next at its start.
+          - At either end of a sibling group, navigation stops; it does not jump into another parent's children.
+        - **Left and right — optional, off by default**
+          - Enable Left/right block navigation in settings to use these rules:
+            - Left at the very start of a block: go to its parent.
+            - Right at the very end of a block: go to a child. If a previously visited child is remembered for this session, return to that child; otherwise use the first child.
+            - Right at the end of a block with no children: create an empty child, expand the parent and focus the child.
+            - In the middle of the text, Left/Right retain normal text-cursor movement. Navigation requires a focused native editor and a collapsed selection. Holding an arrow does not repeatedly navigate or create empty descendants.
+            - Selected text is not treated as a navigation boundary.
+            - From a top-level block, Left can focus the page title. From the title, Right can navigate into the page's children. The page title has no parent or sibling navigation.
+      - **4. Drag and drop**
+        - Drag a block by its existing Roam bullet/control handle.
+        - Drop in the top quarter of a target card to place the dragged block before it.
+        - Drop in the bottom quarter to place it after the target.
+        - Drop near the right edge, within the middle half, to make it a child of the target.
+        - An edge indicator shows the active drop destination. The center of a card is not a drop destination.
+        - The whole branch moves using Roam's block-move API; descendant blocks remain attached to it.
+        - Dropping a block into itself or into one of its own descendants is rejected.
+        - The page-title card is not a draggable block.
+      - **5. Floating block actions and export**
+        - Three optional buttons appear above the selected ordinary block:
+          - Add sibling — insert an empty block after the selected block.
+          - Add child — append an empty child, expand the parent and focus the child.
+          - Export branch — download the selected block and its descendants as a Markdown outline, preserving sibling order.
+        - Export is text-based. It is not a graph backup, image/PDF exporter, or a full reproduction of every rendered Roam component. Linked resources are not downloaded or bundled.
+        - The buttons are hidden while recognized command palettes, dialogs, popovers or the plugin settings are open. They can also be switched off entirely. They do not appear on the page-title card.
+      - **6. Settings**
+        - Open settings by double-clicking/right-clicking the icon or running `Gingko Writing: Settings`.
+        - {{[[table]]}}
+          - Setting
+            - Purpose
+              - Initial value / range
+          - Block buttons
+            - Show the three floating block actions
+              - On
+          - Paper texture
+            - Fine irregular paper fibers inside the highlighted branch only
+              - On
+          - Left/right block navigation
+            - Enable boundary-based parent/child navigation
+              - Off
+          - Side margins
+            - Content breathing room; the canvas itself fills the workspace
+              - 40 px; 16–120 px
+          - Inactive text opacity
+            - Visibility of unrelated blocks; smaller means fainter
+              - 18%; 2–80%
+        - Hovering any card restores its text to full opacity, including siblings, ancestors, unrelated blocks and the page title. Moving away restores inactive opacity; hovering does not change the selected branch.
+        - Existing preferences from the earlier script are read on first use, so your values may differ from the initial values above.
+        - In the plugin version, changed preferences are stored through Roam's extension settings when writing is permitted, with a local copy for compatibility. The `roam/js` fallback stores preferences locally.
+        - Column zoom and remembered child navigation are session-only.
+      - **7. Update, exit and uninstall**
+        - Click the icon or run `Gingko Writing: Toggle` to leave the view and request exit from Zen Mode.
+        - To update a local plugin, replace the files in the same folder and reload the developer extension. The archive always uses the stable `Gingko-Writing` folder name; only the release ZIP name and internal version change.
+        - Disabling/unloading the plugin removes its icon, settings dialog, floating controls, registered commands, listeners and injected styles, and restores marked outline/title elements.
+        - If disabled while active, it also requests exit from Zen Mode.
+        - Removing the plugin does not delete your pages or blocks. Normal edits, title renames and moves made while using it remain real changes in your graph.
+        - For the standalone script, stop the `roam/js` block and reload Roam to fully unload it.
+      - **8. Scope and compatibility**
+        - Designed for the main outline. Linked references, query contents and embedded outlines are not independently transformed into the horizontal hierarchy.
+        - A page with no visible block cannot currently enter this mode; create a normal block first.
+        - The page-title column requires Roam's native page-title container. A zoomed block view without that container has no separate title card.
+        - It uses Roam DOM selectors as well as public APIs. Future Roam markup changes or plugins that rewrite titles, keyboard handling, scrolling or Zen Mode can require adjustments.
+        - Zen detection and switching are best-effort; a notice is shown when a contradictory state is detected. Customized or unavailable Zen shortcuts may prevent switching.
+        - Syntax, focus/navigation/layout regression checks and mocked plugin load/unload/reload checks passed. The author tested and approved this version in a live Roam graph. Compatibility with every theme and plugin combination is not guaranteed.
+        - There are no bundled runtime dependencies or remote script downloads. User-triggered export downloads a local Markdown file; native Roam graph changes and extension preferences use Roam's own APIs.
+      - **9. Acknowledgements**
+        - Thank you to [Gingko Writer](https://gingkowriter.com/) for the inspiration: writing as a horizontal tree, keeping the bigger picture and nearby detail visible together.
+        - Thank you also to [Obsidian Lineage](https://github.com/ycnmhd/obsidian-lineage) for providing a useful reference for this interaction approach within an outliner-based writing tool.
+        - Gingko Writing is an independent Roam adaptation. It is not an official Gingko Writer product, is not affiliated with either project, and is not a complete port of either application. The acknowledgements describe design inspiration and interaction reference, not endorsement.
+    - **Open Settings**
+      - Press Cmd+, (Windows/Linux: Ctrl+,) to open Roam's Settings panel — just like any other Mac app. Press it again to close.
+      - Also available from the Command Palette: Toggle Settings.
+      - **Notes**
+        - Designed for the Roam desktop app. In a web browser, Cmd+, is usually taken by the browser itself.
+        - The shortcut is fixed to Cmd+, / Ctrl+, and is not configurable in Settings → Hotkeys.
+        - Works by clicking the top-right `⋯` menu → Settings for you, so it relies on Roam's UI structure and may need an update if Roam redesigns that menu.
+        - Read-only: it never reads or writes your graph data, and makes no network requests.
+    - **Persistent Sidebar**
+      - Everything in your right sidebar comes back after you restart Roam.
+      - ![Roam just after a restart, with the same three windows back in the right sidebar](https://raw.githubusercontent.com/sweenzor/roam-persistent-sidebar/0d9a725e4508e7586ff3536d2a3b34322d75b7c7/docs/images/sidebar-restored.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-persistent-sidebar/0d9a725e4508e7586ff3536d2a3b34322d75b7c7/docs/images/sidebar-restored.png)
+      - Roam forgets the right sidebar when you quit or reload, unless you pin each window. Persistent Sidebar keeps every window that's open there and puts them all back, in the same order, the next time you open the graph.
+      - Nothing is pinned for you. Nothing is written to your graph unless you turn on the [sidebar log](https://github.com/sweenzor/roam-persistent-sidebar/tree/4cb3289d1109566cc9c4ea95835d3833fbce1385#sidebar-log), and nothing is sent over the network.
+      - **Getting started**
+        - Install Persistent Sidebar from Roam Depot.
+        - Use the right sidebar as usual. There's nothing to set up.
+        - The picture above is Roam just after it was quit and opened again: the two pages and the block that were in the sidebar are back where they were.
+        - To go back to Roam's normal sidebar, turn the extension off in Settings → Roam Depot.
+      - **What comes back**
+        - ![A restored sidebar with a pinned page, references to a page, a collapsed page, a block, a collapsed graph and a collapsed search](https://raw.githubusercontent.com/sweenzor/roam-persistent-sidebar/0d9a725e4508e7586ff3536d2a3b34322d75b7c7/docs/images/window-kinds.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-persistent-sidebar/0d9a725e4508e7586ff3536d2a3b34322d75b7c7/docs/images/window-kinds.png)
+        - {{[[table]]}}
+          - 
+            - After a restart
+          - Every kind of window
+            - Pages (Outline of:), blocks (Block Outline), references (References to:), graph views (Graph of) and searches (Search).
+          - Order
+            - Windows are in the order you left them, top to bottom.
+          - Collapsed windows
+            - A window you folded with its caret comes back folded.
+          - Pinned windows
+            - A window you pinned stays pinned. No other window is pinned.
+          - The sidebar itself
+            - If you had the sidebar closed, it stays closed, with its windows in it for when you open it.
+        - The sidebar is saved as you use it, so it also comes back after a crash or a forced quit. If a page or block in the sidebar was deleted in the meantime, its window is left out.
+      - **Sidebar log**
+        - The sidebar log is an optional record of everything you open in and close from the right sidebar. It's off unless you turn it on.
+        - Turn it on in Settings → Persistent Sidebar:
+        - ![The Persistent Sidebar settings tab, with the Sidebar log switch on and the Sidebar log page field](https://raw.githubusercontent.com/sweenzor/roam-persistent-sidebar/0d9a725e4508e7586ff3536d2a3b34322d75b7c7/docs/images/settings.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-persistent-sidebar/0d9a725e4508e7586ff3536d2a3b34322d75b7c7/docs/images/settings.png)
+        - {{[[table]]}}
+          - Setting
+            - What it does
+              - To start with
+          - Sidebar log
+            - Adds every window opened in or closed from the right sidebar to the sidebar log page, with the time.
+              - Off
+          - Sidebar log page
+            - The page the log is added to. Type another page's name to use that page.
+              - Empty, which means the page Sidebar Log
+        - **What the log looks like**
+          - Each day gets one block that links to that day's daily note. Under it there's one line for each window you opened or closed, with the time:
+          - ![The Sidebar Log page: a block for the day, and under it one line for each window opened or closed](https://raw.githubusercontent.com/sweenzor/roam-persistent-sidebar/0d9a725e4508e7586ff3536d2a3b34322d75b7c7/docs/images/sidebar-log.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-persistent-sidebar/0d9a725e4508e7586ff3536d2a3b34322d75b7c7/docs/images/sidebar-log.png)
+          - The lines are worded like the window headers in Roam's sidebar:
+          - {{[[table]]}}
+            - In the sidebar
+              - In the log
+            - Open a page
+              - `14:05 Opened [[Alfama]]`
+            - Open a block
+              - `14:06 Opened ((block))`, as a block reference
+            - Close the references to a page
+              - `14:20 Closed References to: [[Sintra]]`
+            - Close a graph view
+              - `14:21 Closed Graph of [[Lisbon trip]]`
+            - Close a search
+              - `14:21 Closed Search: `train` `, with the search text as code
+          - Search text goes into the log as code, so brackets, tags or anything else you typed into a search stay plain text there and link to nothing.
+        - **The log in Linked References**
+          - The lines link to the pages and blocks themselves. So a page that has been in your sidebar lists those times in its Linked References, and each daily note lists what you had in the sidebar that day.
+          - ![The page Alfama, with the Sidebar Log entry for when it was opened listed in its Linked References](https://raw.githubusercontent.com/sweenzor/roam-persistent-sidebar/0d9a725e4508e7586ff3536d2a3b34322d75b7c7/docs/images/sidebar-log-linked-references.png)[🔗](https://raw.githubusercontent.com/sweenzor/roam-persistent-sidebar/0d9a725e4508e7586ff3536d2a3b34322d75b7c7/docs/images/sidebar-log-linked-references.png)
+      - **Privacy**
+        - Stays on this computer. The saved sidebar is kept in the Roam app's storage on this computer. The extension makes no network requests.
+        - Not in your graph. The saved sidebar isn't stored in your graph, so people you share the graph with don't see it or get it.
+        - The log is the exception. With Sidebar log on, the log page is an ordinary page in your graph. Anyone who can read the graph can read it.
+        - Where the sidebar is kept
+        - The windows, their order, which are collapsed or pinned, and whether the sidebar is open are saved under the graph's name in the Roam app's own storage on your computer (the browser's local storage and IndexedDB). They're saved again a moment after every change, and written straight to disk so that a crash doesn't lose them.
+        - The two settings above are ordinary Roam extension settings, which Roam keeps with the graph.
+      - **Limitations**
+        - One computer at a time. The sidebar is kept on the computer you're using, separately for each graph. It doesn't follow you to another computer or browser: each one keeps its own sidebar for the graph, and a computer you haven't used the graph on starts with Roam's normal sidebar. Following you between computers is [on the list](https://github.com/sweenzor/roam-persistent-sidebar/issues/2).
+        - Clearing Roam's site data on a computer clears the saved sidebar there.
+      - **Coming from Autopin**
+        - Persistent Sidebar replaces [Autopin](https://github.com/sweenzor/roam-autopin), which kept the sidebar by pinning every window. Turn Autopin off when you turn this on. Windows Autopin pinned stay pinned until you unpin them.
+      - **Feedback and source**
+        - Report problems or ideas at [github.com/sweenzor/roam-persistent-sidebar/issues](https://github.com/sweenzor/roam-persistent-sidebar/issues). The source code and changelog are at [github.com/sweenzor/roam-persistent-sidebar](https://github.com/sweenzor/roam-persistent-sidebar).
+    - **Reading Desk**
+      - **Overview**
+        - Reading Desk gives your existing Roam pages a table of contents, making long notes easier to scan and navigate. See the structure formed by H1–H3 headings and jump straight to the section you need, then read, annotate and gather questions in the same workspace.
+          - See a page’s heading structure in one place and jump between sections.
+          - Keep comments, marks and highlights beside the text.
+          - Review annotations and questions in one panel.
+      - **Getting started**
+        - Open Settings → Roam Depot, find Reading Desk and install it.
+        - Open an existing Roam page. Click the book icon in the top bar or run Reading Desk: Open Reading Panel.
+        - Use Contents to navigate, or mark a paragraph with Alt+M and add a question with Alt+Q. These tools are available without importing a book.
+      - **Features**
+        - [Page contents & navigation](https://github.com/DelmarHuang/roam-reading-desk/tree/7c7a951ac69e16a8d42b0bb0da5c236ad05d531a#en-contents) · [Reading panel](https://github.com/DelmarHuang/roam-reading-desk/tree/7c7a951ac69e16a8d42b0bb0da5c236ad05d531a#en-panel) · [Margin notes from native comments](https://github.com/DelmarHuang/roam-reading-desk/tree/7c7a951ac69e16a8d42b0bb0da5c236ad05d531a#en-margin-notes) · [Mark It & highlights](https://github.com/DelmarHuang/roam-reading-desk/tree/7c7a951ac69e16a8d42b0bb0da5c236ad05d531a#en-marks) · [Questions](https://github.com/DelmarHuang/roam-reading-desk/tree/7c7a951ac69e16a8d42b0bb0da5c236ad05d531a#en-questions) · [Reading notes](https://github.com/DelmarHuang/roam-reading-desk/tree/7c7a951ac69e16a8d42b0bb0da5c236ad05d531a#en-reading-notes) · [EPUB import](https://github.com/DelmarHuang/roam-reading-desk/tree/7c7a951ac69e16a8d42b0bb0da5c236ad05d531a#en-import) · [Book maintenance](https://github.com/DelmarHuang/roam-reading-desk/tree/7c7a951ac69e16a8d42b0bb0da5c236ad05d531a#en-maintenance)
+      - **Page contents & navigation**
+        - Make long pages easier to explore with a table of contents built from their existing H1–H3 headings.
+          - For ordinary Roam pages: use it with research notes, meeting records and long articles, without importing a book.
+          - See the structure: browse the heading hierarchy in the Contents tab instead of scrolling through the whole page.
+          - Jump to a section: click a heading to navigate to it; a collapsed heading opens.
+          - For imported books too: use the same contents panel to navigate chapters.
+      - **Reading panel**
+        - Five tabs: Contents, Annotations, Questions, Notes and Settings.
+        - Reading progress is estimated per chapter, and you can mark chapters as read yourself.
+        - All Books gathers annotations from every book and from pages you choose to include.
+      - **Margin notes from native comments**
+        - Roam's own comments appear in full beside their paragraph, in the empty margin, the way Folio places margin notes. The text keeps its width.
+        - When the margin is too narrow, only the commented paragraph makes room for its note.
+        - Choose Cards or Minimal, a colour, and oldest or newest first. Each card shows its date.
+        - Click a note to line it up with its paragraph. × deletes the comment (and its empty thread block); ↗ opens the native thread.
+        - Comments written as block references show the referenced text. Video timestamp notes are never shown.
+      - **Mark It & highlights**
+        - Mark It (Alt+M) tags a paragraph with #mark. The tag stays in the text and is hidden while reading.
+        - Six mark styles: margin dot + bold (default), bookmark ribbon, gold highlighter, pull quote, sticky note, ink emphasis.
+        - Native ^^highlights^^ get a colour and style that stay readable on warm paper themes.
+      - **Questions**
+        - Toggle Question (Alt+Q) adds #question at the end of a block, or a `Question::` attribute at its start.
+        - The Questions tab collects #question tags, your own question tags, question attributes and native TODOs. DONE items are left out.
+      - **Reading notes**
+        - In Annotations, tick items and create a notes draft: a page that references the original blocks and links back to the book.
+        - The draft's date links to its Daily Notes page. The new notes open in the right sidebar (or the main window).
+        - The Notes tab opens the notes page and lists every draft folded by day.
+      - **EPUB import**
+        - If you want to read a book in Roam, run Reading Desk: Import EPUB, choose an EPUB file and confirm the preview.
+          - Text, images, footnotes, internal links and formulas are imported in their original order.
+          - The book's table of contents becomes H1–H3 headings; a fourth level becomes bold text.
+          - The EPUB is parsed on your device. Images are uploaded to your graph only after you confirm the preview.
+          - Interrupted imports can be resumed.
+      - **Book maintenance**
+        - Repair This Book previews repairs to heading levels, footnote markers and numbered links. Repairs can be undone.
+        - Remove Images deletes a book’s images while keeping its text.
+        - Delete Book removes its chapters and files used only by that book; page containers and native comments remain.
+      - **Commands & shortcuts**
+        - {{[[table]]}}
+          - Command
+            - Default
+          - Reading Desk: Open Reading Panel
+            - customisable
+          - Reading Desk: Browse Annotations
+            - —
+          - Reading Desk: Toggle Mark
+            - Alt+M
+          - Reading Desk: Toggle Question
+            - Alt+Q
+          - Reading Desk: Open Reading Notes
+            - customisable
+          - Reading Desk: Continue Reading
+            - customisable
+          - Reading Desk: Import EPUB
+            - —
+          - Reading Desk: Manage Imported Books
+            - —
+          - Reading Desk: Recover Existing Book
+            - —
+          - Reading Desk: Preview Book Link Repairs
+            - —
+        - Command names remain in English. Configure shortcuts in Reading Desk → Settings → Keyboard Shortcuts. On macOS, use Option for Alt.
+      - **Settings**
+        - Language: Auto (browser language), English, 中文, Italiano, Deutsch, Français, Español.
+        - Reading: collapse the previous chapter, automatic progress, text width (fill the line or keep the theme's line length).
+        - Native comments: margin notes on or off, style, colour, order.
+        - Highlights and Mark It, Questions, Keyboard shortcuts, where new reading notes open, and Maintenance.
+        - Language, import, book management, progress, margin notes, highlight colour and question tags are also in Roam's Settings → Reading Desk.
+      - **Data & usage**
+        - Books are ordinary Roam pages and blocks. Uninstalling the extension leaves them, your comments and your highlights untouched.
+        - The book library is kept on `roam/epub-importer/library`, reading progress and repair backups on `roam/epub-importer/reader`. Unfinished imports are cached in your browser.
+        - Destructive actions show a preview first. Repairs can be undone, and shared or unverified attachments are never deleted.
+      - **Frequently asked questions**
+        - Why is a heading missing from Contents? The contents panel uses Roam’s H1–H3 heading blocks. Format section headings as H1, H2 or H3; bold text alone does not create a heading entry.
+        - Do I need to import a book? No. Page contents, margin comments, marks, highlights and questions can be used on ordinary Roam pages. Chapter progress and book management apply to imported books.
+          - A heading or footnote marker looks wrong: panel → Settings → Repair This Book.
+          - Margin notes cover text in a narrow window: widen the window or close a sidebar; until then only the commented paragraph makes room.
+          - A book is missing after an update: run Reading Desk: Recover Existing Book.
+        - Reading Desk works with Roam themes, including Folio. When both plugins are enabled, Reading Desk handles the paragraph-mark shortcut to avoid applying it twice.
+      - **More plugins**
+        - Folio — Warm, magazine-inspired typography and modular tools for your Roam workspace.
+        - Version Studio — Compare note versions, follow your thinking and rewrite with confidence.
+        - Install each plugin separately from Roam Depot.
+    - **Roam Power Template Hub**
+      - ____A searchable gallery for all your Roam templates — organise them in roam/templates/__ category pages, preview before inserting, and fill variables like ${input:Client} and ${today} in one form.__*
+      - ![Roam Power Template Hub](https://github.com/dragonforce2010/roam-power-template-hub/raw/main/docs/media/hero.png)[🔗](https://github.com/dragonforce2010/roam-power-template-hub/blob/main/docs/media/hero.png)
+      - [简体中文说明](https://github.com/dragonforce2010/roam-power-template-hub/blob/main/README.zh-CN.md)
+      - **Why**
+        - Zero migration. Reads Roam's own templates (`roam/templates`, `#roam/templates`) plus category pages like `roam/templates/Work/Meetings`.
+        - Find, preview, insert. Fuzzy search over names, categories and content; favorites and recents; a live preview.
+        - Light variables. `${today}` `${tomorrow}` `${date:YYYY-MM-DD}` `${time}` `${page}` `${input:Name|default}` `${select:Name|A,B}` `${cursor}` — asked once, in one form.
+        - Inserts the Roam way. An empty block becomes the first template block; headings, view types and fold state are kept; one Undo removes it all.
+      - **Install**
+        - In Roam, open Roam Depot from the left sidebar.
+        - Search for Roam Power Template Hub and click Install.
+        - Settings live under Settings → Roam Power Template Hub.
+      - **Using it**
+        - Type `/Template Hub` in a block (or click the top-bar button).
+        - Search, press Enter, fill the fields, press Enter again.
+        - Right-click any block → Save as template to add it to a category.
+        - ![demo](https://github.com/dragonforce2010/roam-power-template-hub/raw/main/docs/media/demo.gif)[🔗](https://github.com/dragonforce2010/roam-power-template-hub/blob/main/docs/media/demo.gif)
+      - **Commands**
+        - Template Hub: Insert a template
+        - Template Hub: Undo last template insert
+        - Slash command: Template Hub
+        - Block menu: Save as template
+      - **Settings**
+        - When the focused block has text: insert after it / under it
+        - Top-bar button
+        - Language
+      - **Privacy and data**
+        - Reads template pages; writes only the blocks you insert or save. No network access.
+      - **Known limitations**
+        - Variables are resolved by Template Hub only; Roam's own `;;` menu inserts them as text.
+        - Conditions and loops are SmartBlocks' job.
+      - **Quality**
+        - Built with Roam's own React and Blueprint (no bundled UI framework), English and 简体中文 interface, light and dark themes. Everything it adds is removed when you disable it. Tested with unit tests and an end-to-end suite in a real Roam graph.
+    - **Roam Power Pane Zoom**
+      - Zoom the main page and the sidebars independently. Big comfortable text while you write, small dense references on the side — one click, remembered per device.
+      - ![Roam Power Pane Zoom](https://github.com/dragonforce2010/roam-power-pane-zoom/raw/main/docs/media/hero.png)[🔗](https://github.com/dragonforce2010/roam-power-pane-zoom/blob/main/docs/media/hero.png)
+      - ▶ [Watch the demo on YouTube](https://youtu.be/4cN6sGxDxw4) · [All 10 Roam Power plugins in 50 seconds](https://youtu.be/i9vgICCSAX0)
+      - [简体中文说明](https://github.com/dragonforce2010/roam-power-pane-zoom/blob/main/README.zh-CN.md)
+      - **Why**
+        - Asked for twice in the Roam community. Browser zoom and theme font sizes are global; this is per pane.
+        - Controls where you look. `− 110% +` in the top bar for the page and above the right sidebar for the sidebar; click the number to reset.
+        - Per device. A laptop and a big monitor need different sizes, so zoom is remembered per device (sync is optional).
+        - Safe by design. Text-only mode keeps layout and popups exactly where Roam puts them; zoom pauses in the PDF reader.
+      - **Install**
+        - In Roam, open Roam Depot from the left sidebar.
+        - Search for Roam Power Pane Zoom and click Install.
+        - Settings live under Settings → Roam Power Pane Zoom.
+      - **Using it**
+        - Use `−` / `+` in the top bar (main page) and above the right sidebar.
+        - Open the ▾ menu for presets: Writing, Reading, Dense; or reset all.
+        - ![demo](https://github.com/dragonforce2010/roam-power-pane-zoom/raw/main/docs/media/demo.gif)[🔗](https://github.com/dragonforce2010/roam-power-pane-zoom/blob/main/docs/media/demo.gif)
+      - **Commands**
+        - Pane Zoom: Main page / Right sidebar / Left sidebar — Zoom in / out / reset
+        - Pane Zoom: Reset all panes
+        - Pane Zoom: Preset — Writing / Reading / Dense
+      - **Settings**
+        - Zoom style: whole pane / text only
+        - Step: 10% / 5%
+        - Same zoom on all devices
+        - Top-bar and sidebar controls
+        - Language
+      - **Privacy and data**
+        - Pure CSS; reads and writes no notes.
+      - **Known limitations**
+        - Zoom multiplies with browser zoom and your theme's font size.
+      - **Quality**
+        - Built with Roam's own React and Blueprint (no bundled UI framework), English and 简体中文 interface, light and dark themes. Everything it adds is removed when you disable it. Tested with unit tests and an end-to-end suite in a real Roam graph.
 - [[December 3rd, 2026]]
   - [[Roam Depot Extensions]]
     - **File Manager**
@@ -1947,6 +2605,9 @@
       - Block results now include paths, improved truncation, and clearer match highlighting
       - Added a preview window that can be toggled with `ctrl-o`
       - ![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Fhelp%2FcDSpdGkLLo.gif?alt=media&token=a86d177f-341c-4f81-8dfb-cd43e3cd979c)
+
+#### [[2026]]
+
 - [[May 15th, 2026]]
   - [[Quality of Life Improvements]]
     - Inline page search `[[]]` now sorts the exact match to the top
@@ -2474,9 +3135,6 @@
         - Open the Roam command palette (`Cmd+P`) and run:
           - Book autocomplete — search and insert books
           - Google maps autocomplete — search and insert locations
-
-#### [[2026]]
-
 - [[March 9th, 2026]]
   - [[Quality of Life Improvements]]
     - Moved all export / import options into a central location in settings

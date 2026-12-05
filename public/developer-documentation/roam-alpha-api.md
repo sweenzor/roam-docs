@@ -1845,6 +1845,33 @@
         - ```javascript
           await roamAlphaAPI.file.get({url: "https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/..."})
           // => File {name: "GVfB6XBcMR.pdf", type: "application/pdf", size: 183424, ...}```
+    - `roamAlphaAPI.file.list`
+      - Description::
+        - List the files uploaded to the open graph, newest first.
+        - Shipping with the next web release.
+        - Files whose upload never finished are left out.
+        - Works on local graphs in the desktop app, where it lists the graph's files on disk.
+          - On a local graph in the web app the promise rejects.
+          - On a desktop app too old to list files the promise rejects, asking to update the app.
+      - Return::
+        - Promise resolving to an array of `{url, filename, mimetype, size, uploadTime}`
+          - `url` (string): the file's url, accepted by `roamAlphaAPI.file.delete`
+            - Hosted graph: a firebase storage url, also accepted by `roamAlphaAPI.file.get`
+            - Local graph: a `local-asset://` url of the open graph, which `roamAlphaAPI.file.get` does not accept
+          - `filename` (string): the original file name on a hosted graph; the stored name (file id plus extension) on a local graph
+          - `mimetype` (string): the file's type, null when unknown
+          - `size` (number): size in bytes
+          - `uploadTime` (number): upload time in epoch ms on a hosted graph; the file's last-modified time on a local graph
+      - Example::
+        - ```javascript
+          await roamAlphaAPI.file.list()
+          // =>
+          [{url:        "https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/...",
+            filename:   "image.png",
+            mimetype:   "image/png",
+            size:       127716,
+            uploadTime: 1793198984434},
+           ...]```
     - `roamAlphaAPI.file.delete`
       - Description::
         - Delete a file hosted on Roam.

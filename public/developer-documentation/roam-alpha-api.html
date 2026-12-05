@@ -4418,6 +4418,65 @@ await roamAlphaAPI.file.upload({file: new File([&quot;&quot;], &quot;notes.txt&q
 </li>
 </ul>
 </li>
+<li><code>roamAlphaAPI.file.list</code>
+<ul>
+<li>Description::
+<ul>
+<li>List the files uploaded to the open graph, newest first.
+</li>
+<li>Shipping with the next web release.
+</li>
+<li>Files whose upload never finished are left out.
+</li>
+<li>Works on local graphs in the desktop app, where it lists the graph's files on disk.
+<ul>
+<li>On a local graph in the web app the promise rejects.
+</li>
+<li>On a desktop app too old to list files the promise rejects, asking to update the app.
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Return::
+<ul>
+<li>Promise resolving to an array of <code>{url, filename, mimetype, size, uploadTime}</code>
+<ul>
+<li><code>url</code> (string): the file's url, accepted by <code>roamAlphaAPI.file.delete</code>
+<ul>
+<li>Hosted graph: a firebase storage url, also accepted by <code>roamAlphaAPI.file.get</code>
+</li>
+<li>Local graph: a <code>local-asset://</code> url of the open graph, which <code>roamAlphaAPI.file.get</code> does not accept
+</li>
+</ul>
+</li>
+<li><code>filename</code> (string): the original file name on a hosted graph; the stored name (file id plus extension) on a local graph
+</li>
+<li><code>mimetype</code> (string): the file's type, null when unknown
+</li>
+<li><code>size</code> (number): size in bytes
+</li>
+<li><code>uploadTime</code> (number): upload time in epoch ms on a hosted graph; the file's last-modified time on a local graph
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Example::
+<ul>
+<li><pre><code>await roamAlphaAPI.file.list()
+// =&gt;
+[{url:        &quot;https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/...&quot;,
+  filename:   &quot;image.png&quot;,
+  mimetype:   &quot;image/png&quot;,
+  size:       127716,
+  uploadTime: 1793198984434},
+ ...]</code></pre>
+</li>
+</ul>
+</li>
+</ul>
+</li>
 <li><code>roamAlphaAPI.file.delete</code>
 <ul>
 <li>Description::
