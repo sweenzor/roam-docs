@@ -1,6 +1,6 @@
 {
  "graph": "help",
- "exportedAt": "2026-12-09T19:14:08.277Z",
+ "exportedAt": "2026-12-16T01:29:33.385Z",
  "transport": "backend-api",
  "shortcuts": [
   [
@@ -27176,6 +27176,10 @@
    ":block/uid": "12-15-2025"
   },
   {
+   ":node/title": "December 15th, 2026",
+   ":block/uid": "12-15-2026"
+  },
+  {
    ":node/title": "Roam Depot",
    ":block/children": [
     {
@@ -36151,7 +36155,7 @@
        ":block/uid": "z7nDW4FYi",
        ":block/string": "[[2021]]",
        ":block/heading": 3,
-       ":block/order": 49
+       ":block/order": 50
       },
       {
        ":block/refs": [
@@ -39314,7 +39318,7 @@
        ":block/uid": "oEUzBpPVt",
        ":block/string": "[[2022]]",
        ":block/heading": 3,
-       ":block/order": 48
+       ":block/order": 49
       },
       {
        ":block/refs": [
@@ -43896,7 +43900,7 @@
        ":block/uid": "3DcyG9fYJ",
        ":block/string": "[[2023]]",
        ":block/heading": 3,
-       ":block/order": 47
+       ":block/order": 48
       },
       {
        ":block/refs": [
@@ -49734,7 +49738,7 @@
        ":block/uid": "N8o9mOFxV",
        ":block/string": "[[2024]]",
        ":block/heading": 3,
-       ":block/order": 46
+       ":block/order": 47
       },
       {
        ":block/refs": [
@@ -58876,7 +58880,7 @@
        ":block/uid": "e3HyGxGmz",
        ":block/string": "[[2025]]",
        ":block/heading": 3,
-       ":block/order": 45
+       ":block/order": 46
       },
       {
        ":block/refs": [
@@ -58932,7 +58936,7 @@
        ],
        ":block/uid": "yCa6IFyF-",
        ":block/string": "[[May 21st, 2026]]",
-       ":block/order": 43
+       ":block/order": 44
       },
       {
        ":block/refs": [
@@ -58973,7 +58977,7 @@
        ],
        ":block/uid": "s1JCTlMYp",
        ":block/string": "[[May 28th, 2026]]",
-       ":block/order": 42
+       ":block/order": 43
       },
       {
        ":block/refs": [
@@ -59015,7 +59019,7 @@
        ],
        ":block/uid": "GtQy1iARj",
        ":block/string": "[[June 1st, 2026]]",
-       ":block/order": 41
+       ":block/order": 42
       },
       {
        ":block/refs": [
@@ -59142,7 +59146,7 @@
        ],
        ":block/uid": "FfZFcIMVi",
        ":block/string": "[[June 2nd, 2026]]",
-       ":block/order": 40
+       ":block/order": 41
       },
       {
        ":block/refs": [
@@ -59178,7 +59182,7 @@
        ],
        ":block/uid": "o0biga_ls",
        ":block/string": "[[June 9th, 2026]]",
-       ":block/order": 39
+       ":block/order": 40
       },
       {
        ":block/refs": [
@@ -59207,7 +59211,7 @@
        ],
        ":block/uid": "1oHVhjf1j",
        ":block/string": "[[June 10th, 2026]]",
-       ":block/order": 38
+       ":block/order": 39
       },
       {
        ":block/refs": [
@@ -59246,7 +59250,7 @@
        ],
        ":block/uid": "jlW42mQ3s",
        ":block/string": "[[June 11th, 2026]]",
-       ":block/order": 37
+       ":block/order": 38
       },
       {
        ":block/refs": [
@@ -59793,7 +59797,7 @@
        ],
        ":block/uid": "Wp3IwehIi",
        ":block/string": "[[June 13th, 2026]]",
-       ":block/order": 36
+       ":block/order": 37
       },
       {
        ":block/refs": [
@@ -59934,7 +59938,7 @@
        ],
        ":block/uid": "T7MyhAu_Z",
        ":block/string": "[[June 30th, 2026]]",
-       ":block/order": 35
+       ":block/order": 36
       },
       {
        ":block/refs": [
@@ -59990,7 +59994,7 @@
        ],
        ":block/uid": "MdrAuMqaU",
        ":block/string": "[[July 2nd, 2026]]",
-       ":block/order": 34
+       ":block/order": 35
       },
       {
        ":block/refs": [
@@ -60019,7 +60023,7 @@
        ],
        ":block/uid": "MUux5EgdX",
        ":block/string": "[[July 6th, 2026]]",
-       ":block/order": 33
+       ":block/order": 34
       },
       {
        ":block/refs": [
@@ -60053,7 +60057,7 @@
        ],
        ":block/uid": "Omo5TNL1L",
        ":block/string": "[[July 7th, 2026]]",
-       ":block/order": 32
+       ":block/order": 33
       },
       {
        ":block/refs": [
@@ -60232,7 +60236,7 @@
        ],
        ":block/uid": "6kZb0aiyX",
        ":block/string": "[[July 10th, 2026]]",
-       ":block/order": 31
+       ":block/order": 32
       },
       {
        ":block/refs": [
@@ -60385,7 +60389,7 @@
        ],
        ":block/uid": "VoTSRMSbW",
        ":block/string": "[[July 13th, 2026]]",
-       ":block/order": 30
+       ":block/order": 31
       },
       {
        ":block/refs": [
@@ -60419,7 +60423,7 @@
        ],
        ":block/uid": "x3tGBCvQq",
        ":block/string": "[[July 15th, 2026]]",
-       ":block/order": 29
+       ":block/order": 30
       },
       {
        ":block/refs": [
@@ -60448,7 +60452,7 @@
        ],
        ":block/uid": "CNp2sgkob",
        ":block/string": "[[July 23rd, 2026]]",
-       ":block/order": 28
+       ":block/order": 29
       },
       {
        ":block/refs": [
@@ -60499,7 +60503,7 @@
        ],
        ":block/uid": "Oe6_LO9ka",
        ":block/string": "[[July 28th, 2026]]",
-       ":block/order": 27
+       ":block/order": 28
       },
       {
        ":block/refs": [
@@ -60559,7 +60563,7 @@
        ],
        ":block/uid": "jYcUoRTGl",
        ":block/string": "[[July 29th, 2026]]",
-       ":block/order": 26
+       ":block/order": 27
       },
       {
        ":block/refs": [
@@ -61199,7 +61203,7 @@
        ],
        ":block/uid": "iYlYbcCWh",
        ":block/string": "[[August 11th, 2026]]",
-       ":block/order": 25
+       ":block/order": 26
       },
       {
        ":block/refs": [
@@ -62790,7 +62794,7 @@
        ],
        ":block/uid": "YXoTyc5pB",
        ":block/string": "[[August 22nd, 2026]]",
-       ":block/order": 24
+       ":block/order": 25
       },
       {
        ":block/refs": [
@@ -62807,7 +62811,7 @@
        ],
        ":block/uid": "3uD6RaJ7K",
        ":block/string": "[[September 9th, 2026]]",
-       ":block/order": 23
+       ":block/order": 24
       },
       {
        ":block/refs": [
@@ -63299,7 +63303,7 @@
        ],
        ":block/uid": "ZCXwQjjYw",
        ":block/string": "[[September 11th, 2026]]",
-       ":block/order": 22
+       ":block/order": 23
       },
       {
        ":block/refs": [
@@ -63515,7 +63519,7 @@
        ],
        ":block/uid": "kBLGC17Sb",
        ":block/string": "[[September 28th, 2026]]",
-       ":block/order": 21
+       ":block/order": 22
       },
       {
        ":block/refs": [
@@ -63931,7 +63935,7 @@
        ],
        ":block/uid": "wSIxrE1g0",
        ":block/string": "[[September 29th, 2026]]",
-       ":block/order": 20
+       ":block/order": 21
       },
       {
        ":block/refs": [
@@ -64552,7 +64556,7 @@
        ],
        ":block/uid": "hI0U1YW-Q",
        ":block/string": "[[October 6th, 2026]]",
-       ":block/order": 19
+       ":block/order": 20
       },
       {
        ":block/refs": [
@@ -65144,7 +65148,7 @@
        ],
        ":block/uid": "qNY6cTAg7",
        ":block/string": "[[October 7th, 2026]]",
-       ":block/order": 18
+       ":block/order": 19
       },
       {
        ":block/refs": [
@@ -65720,7 +65724,7 @@
        ],
        ":block/uid": "E3sxVLAyU",
        ":block/string": "[[October 15th, 2026]]",
-       ":block/order": 17
+       ":block/order": 18
       },
       {
        ":block/refs": [
@@ -65766,7 +65770,7 @@
        ],
        ":block/uid": "NPRJNQ9Qt",
        ":block/string": "[[October 16th, 2026]]",
-       ":block/order": 16
+       ":block/order": 17
       },
       {
        ":block/refs": [
@@ -65815,7 +65819,7 @@
        ],
        ":block/uid": "c_5TqF_pf",
        ":block/string": "[[October 19th, 2026]]",
-       ":block/order": 15
+       ":block/order": 16
       },
       {
        ":block/refs": [
@@ -65871,7 +65875,7 @@
        ],
        ":block/uid": "yUIUTqPfV",
        ":block/string": "[[October 22nd, 2026]]",
-       ":block/order": 14
+       ":block/order": 15
       },
       {
        ":block/refs": [
@@ -65900,7 +65904,7 @@
        ],
        ":block/uid": "Md_GurA4p",
        ":block/string": "[[October 23rd, 2026]]",
-       ":block/order": 13
+       ":block/order": 14
       },
       {
        ":block/refs": [
@@ -66052,7 +66056,7 @@
        ],
        ":block/uid": "9Sl1WrMJg",
        ":block/string": "[[October 26th, 2026]]",
-       ":block/order": 12
+       ":block/order": 13
       },
       {
        ":block/refs": [
@@ -66439,7 +66443,7 @@
        ],
        ":block/uid": "iGAh8RzEq",
        ":block/string": "[[October 27th, 2026]]",
-       ":block/order": 11
+       ":block/order": 12
       },
       {
        ":block/refs": [
@@ -66662,7 +66666,7 @@
        ],
        ":block/uid": "6s-CszDMY",
        ":block/string": "[[October 28th, 2026]]",
-       ":block/order": 10
+       ":block/order": 11
       },
       {
        ":block/refs": [
@@ -66994,7 +66998,7 @@
        ],
        ":block/uid": "rwgrNch7h",
        ":block/string": "[[November 2nd, 2026]]",
-       ":block/order": 9
+       ":block/order": 10
       },
       {
        ":block/refs": [
@@ -67506,7 +67510,7 @@
        ],
        ":block/uid": "3WqwN9Fnj",
        ":block/string": "[[November 6th, 2026]]",
-       ":block/order": 8
+       ":block/order": 9
       },
       {
        ":block/refs": [
@@ -74168,7 +74172,7 @@
        ":block/uid": "Yb9Rk9-46",
        ":block/string": "[[2026]]",
        ":block/heading": 3,
-       ":block/order": 44
+       ":block/order": 45
       },
       {
        ":block/refs": [
@@ -74530,7 +74534,7 @@
        ],
        ":block/uid": "LHjUcqkIi",
        ":block/string": "[[November 10th, 2026]]",
-       ":block/order": 7
+       ":block/order": 8
       },
       {
        ":block/refs": [
@@ -74768,7 +74772,7 @@
        ],
        ":block/uid": "47aSyFxyr",
        ":block/string": "[[November 11th, 2026]]",
-       ":block/order": 6
+       ":block/order": 7
       },
       {
        ":block/refs": [
@@ -75378,7 +75382,7 @@
        ],
        ":block/uid": "FAN8OiEGf",
        ":block/string": "[[November 17th, 2026]]",
-       ":block/order": 5
+       ":block/order": 6
       },
       {
        ":block/refs": [
@@ -76244,7 +76248,7 @@
        ],
        ":block/uid": "IFIuG9gdd",
        ":block/string": "[[November 19th, 2026]]",
-       ":block/order": 4
+       ":block/order": 5
       },
       {
        ":block/refs": [
@@ -76331,7 +76335,7 @@
        ],
        ":block/uid": "v13-4KSxG",
        ":block/string": "[[November 20th, 2026]]",
-       ":block/order": 3
+       ":block/order": 4
       },
       {
        ":block/refs": [
@@ -76928,7 +76932,7 @@
        ],
        ":block/uid": "hKmfrFKLs",
        ":block/string": "[[November 24th, 2026]]",
-       ":block/order": 2
+       ":block/order": 3
       },
       {
        ":block/refs": [
@@ -77503,7 +77507,7 @@
        ],
        ":block/uid": "pg7cE9mQY",
        ":block/string": "[[December 3rd, 2026]]",
-       ":block/order": 1
+       ":block/order": 2
       },
       {
        ":block/refs": [
@@ -81370,6 +81374,649 @@
        ],
        ":block/uid": "GDol5noMt",
        ":block/string": "[[December 4th, 2026]]",
+       ":block/order": 1
+      },
+      {
+       ":block/refs": [
+        {
+         ":block/uid": "12-15-2026"
+        }
+       ],
+       ":block/children": [
+        {
+         ":block/refs": [
+          {
+           ":block/uid": "TpA4naC1T"
+          }
+         ],
+         ":block/children": [
+          {
+           ":block/children": [
+            {
+             ":block/uid": "JDeWDDLd4",
+             ":block/string": "> Think in branches. Write in blocks.",
+             ":block/order": 0
+            },
+            {
+             ":block/uid": "sZiqbpZt5",
+             ":block/string": "Operate your Roam outline like an XMind mind map. Every topic is a real Roam block: create, edit, move, fold and delete them on the map, and the outline changes with you, live, in both directions.",
+             ":block/order": 1
+            },
+            {
+             ":block/uid": "OunIFQThf",
+             ":block/string": "![Mind Map demo: open a page as a map, then add topics with Tab and Enter](https://raw.githubusercontent.com/qcrao/roam-mindmap/main/assets/demo.gif)[🔗](https://raw.githubusercontent.com/qcrao/roam-mindmap/main/assets/demo.gif)",
+             ":block/order": 2
+            },
+            {
+             ":block/children": [
+              {
+               ":block/uid": "l0_xxT3R3",
+               ":block/string": "Roam Depot → search Mind Map → Install.",
+               ":block/order": 0
+              }
+             ],
+             ":block/uid": "A_Rp3RzdF",
+             ":block/string": "Install",
+             ":block/heading": 2,
+             ":block/order": 3
+            },
+            {
+             ":block/children": [
+              {
+               ":block/uid": "c4CdlUZok",
+               ":block/string": "Command palette: Mind Map: Open current page or Mind Map: Open focused block",
+               ":block/order": 0
+              },
+              {
+               ":block/uid": "z-HoSdYmB",
+               ":block/string": "Right-click a bullet: Open as mind map",
+               ":block/order": 1
+              },
+              {
+               ":block/uid": "ri6y3P8gk",
+               ":block/string": "Top bar: the mind map button maps the current page (Shift-click maps the block you are editing)",
+               ":block/order": 2
+              }
+             ],
+             ":block/uid": "uatXuN2H9",
+             ":block/string": "Open",
+             ":block/heading": 2,
+             ":block/order": 4
+            },
+            {
+             ":block/children": [
+              {
+               ":block/uid": "7XsQ9PGrj",
+               ":block/string": "Multi-select: ⇧/⌘-click topics, ⇧-drag a box on the background, or ⌘A. Delete, drag, fold, mark as a task, copy or cut them all at once. One ⌘Z undoes the whole action.",
+               ":block/order": 0
+              },
+              {
+               ":block/uid": "aOBAR6guL",
+               ":block/string": "Copy, cut and paste: topics copy as a Roam outline (`- topic` with 4-space indents), so they paste into Roam pages too. Pasting indented text (tabs, 2 or 4 spaces, `-`/`*` bullets) into the map turns each line into a topic under the selected one. ⌘D duplicates a topic with its subtopics.",
+               ":block/order": 1
+              },
+              {
+               ":block/uid": "0O-LM0zzE",
+               ":block/string": "Insert parent: ⌘⇧Enter wraps the selected topics in a new parent.",
+               ":block/order": 2
+              },
+              {
+               ":block/uid": "ondDq1DMc",
+               ":block/string": "Tasks: ⌘Enter cycles none → TODO → DONE → none; click a checkbox to tick it.",
+               ":block/order": 3
+              },
+              {
+               ":block/uid": "n_ra9R_tj",
+               ":block/string": "Focus: ⌘] makes the selected topic the centre of the map. A breadcrumb in the toolbar shows the way back; ⌘[ steps out one level.",
+               ":block/order": 4
+              },
+              {
+               ":block/uid": "cPBfGTTTW",
+               ":block/string": "Find: ⌘F searches every topic, including ones inside collapsed branches. Those branches open only on the map; nothing is written.",
+               ":block/order": 5
+              },
+              {
+               ":block/uid": "kaPqjn6pT",
+               ":block/string": "Links between topics: select a topic, press `L` (or the link button in the toolbar) and click another topic on the map. A dashed arrow connects them. The link is stored as a Roam block reference: `((…))` is added to the end of the first topic, so it shows up in the outline and in the target's linked references. Click a line to select it and press Delete to remove it (the `((…))` is taken out again). Existing `((…))` and `{{embed: ((…))}}` references between topics on the map are drawn too. `R` hides or shows all lines. Links only connect topics on the current map.",
+               ":block/order": 6
+              },
+              {
+               ":block/uid": "fFDr7swj3",
+               ":block/string": "Minimap: a live thumbnail of the whole map in the corner, drawn the same way as the export, so topics, text, images and colours look like the real map. Outside the current view is dimmed. Click or drag it to move around, and press `M` to hide or show it. Maps with more than 400 visible topics use a simpler, faster thumbnail.",
+               ":block/order": 7
+              },
+              {
+               ":block/uid": "woE5bsRxy",
+               ":block/string": "Export: the toolbar's download button saves a PNG (2×) or SVG, or copies a PNG to the clipboard. Images uploaded to Roam are included (also in encrypted graphs); images from sites that block cross-site reading, and videos or web embeds, are drawn as placeholders. SVG embeds the images, so the file works on its own.",
+               ":block/order": 8
+              },
+              {
+               ":block/uid": "sLVxVPxhW",
+               ":block/string": "Present: press `P`. The map shows an overview, then walks through each branch with the rest dimmed, then shows the overview again. Use →/Space/click for next, ← for back, and Esc to stop. It goes full screen when the browser allows it, and editing keys are ignored while presenting.",
+               ":block/order": 9
+              },
+              {
+               ":block/uid": "b7LDKHbBU",
+               ":block/string": "Find (⌘F) highlights matching topics, even inside collapsed branches:",
+               ":block/order": 10
+              },
+              {
+               ":block/uid": "5ydeX4QxV",
+               ":block/string": "![Find on the map](https://raw.githubusercontent.com/qcrao/roam-mindmap/main/assets/find.png)[🔗](https://raw.githubusercontent.com/qcrao/roam-mindmap/main/assets/find.png)",
+               ":block/order": 11
+              },
+              {
+               ":block/uid": "ZNaFBag7c",
+               ":block/string": "Press `L` and click another topic to link them; the dashed arrow is a real `((block reference))`:",
+               ":block/order": 12
+              },
+              {
+               ":block/uid": "-o4RG3hVZ",
+               ":block/string": "![A link between two topics](https://raw.githubusercontent.com/qcrao/roam-mindmap/main/assets/link.png)[🔗](https://raw.githubusercontent.com/qcrao/roam-mindmap/main/assets/link.png)",
+               ":block/order": 13
+              },
+              {
+               ":block/uid": "N3SmHODbd",
+               ":block/string": "Press `P` to present: an overview, then one branch at a time with the rest dimmed:",
+               ":block/order": 14
+              },
+              {
+               ":block/uid": "Wqn-RxWfo",
+               ":block/string": "![Presenting the Design branch](https://raw.githubusercontent.com/qcrao/roam-mindmap/main/assets/present.png)[🔗](https://raw.githubusercontent.com/qcrao/roam-mindmap/main/assets/present.png)",
+               ":block/order": 15
+              }
+             ],
+             ":block/uid": "6MPxEEzTn",
+             ":block/string": "Features",
+             ":block/heading": 2,
+             ":block/order": 5
+            },
+            {
+             ":block/children": [
+              {
+               ":block/uid": "t1l2okkuI",
+               ":block/string": "Six built-in styles: Classic, Fresh, Business, Midnight, Paper and Vivid. Click Style in the map's toolbar (or press `S`) to switch; the choice is remembered. Auto uses Classic with Roam's light theme and Midnight with a dark theme.",
+               ":block/order": 0
+              },
+              {
+               ":block/uid": "YVnQP4IhO",
+               ":block/string": "![The six styles: Classic, Fresh, Business, Midnight, Paper and Vivid](https://raw.githubusercontent.com/qcrao/roam-mindmap/main/assets/themes.png)[🔗](https://raw.githubusercontent.com/qcrao/roam-mindmap/main/assets/themes.png)",
+               ":block/order": 1
+              }
+             ],
+             ":block/uid": "JKxx7cGXN",
+             ":block/string": "Styles",
+             ":block/heading": 2,
+             ":block/order": 6
+            },
+            {
+             ":block/children": [
+              {
+               ":block/children": [
+                {
+                 ":block/uid": "PXcSAiQ9b",
+                 ":block/string": "Top bar icon: show or hide the top bar button",
+                 ":block/order": 0
+                },
+                {
+                 ":block/uid": "X8QHGzhXg",
+                 ":block/string": "Icon opens: the current page, or the block being edited",
+                 ":block/order": 1
+                },
+                {
+                 ":block/uid": "36XcCnM2p",
+                 ":block/string": "Style: the default style",
+                 ":block/order": 2
+                },
+                {
+                 ":block/uid": "cLiKOovi6",
+                 ":block/string": "Minimap and Block-reference lines: on by default (also `M` / `R` in the map)",
+                 ":block/order": 3
+                }
+               ],
+               ":block/uid": "vgbdPRxPI",
+               ":block/string": "Roam Depot → Mind Map:",
+               ":block/order": 0
+              }
+             ],
+             ":block/uid": "L4NxqpJHe",
+             ":block/string": "Settings",
+             ":block/heading": 2,
+             ":block/order": 7
+            },
+            {
+             ":block/children": [
+              {
+               ":block/uid": "73yRjc35p",
+               ":block/string": "Press `?` in the map for the full list.",
+               ":block/order": 0
+              },
+              {
+               ":block/refs": [
+                {
+                 ":block/uid": "2-eIgz-4z"
+                }
+               ],
+               ":block/children": [
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "Z8qZeua_y",
+                   ":block/string": "Action",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "sKp5HK-Cy",
+                 ":block/string": "Key",
+                 ":block/order": 0
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "4aW1N1Qvn",
+                   ":block/string": "New subtopic",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "1UhjT5kcg",
+                 ":block/string": "Tab",
+                 ":block/order": 1
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "1pdXUhUOP",
+                   ":block/string": "New topic below (on the central topic: new subtopic)",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "NUqsZawqg",
+                 ":block/string": "Enter",
+                 ":block/order": 2
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "ID2g-aLMT",
+                   ":block/string": "New topic above",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "KxjG373bo",
+                 ":block/string": "Shift+Enter",
+                 ":block/order": 3
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "mLCKX5htU",
+                   ":block/string": "Insert a parent topic",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "K6KnHRNpk",
+                 ":block/string": "⌘⇧Enter",
+                 ":block/order": 4
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "QDsSWRlWv",
+                   ":block/string": "Duplicate",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "A0Zgfq2zi",
+                 ":block/string": "⌘D",
+                 ":block/order": 5
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "4vrTVPjC8",
+                   ":block/string": "Edit topic in Roam's own editor (`[[` autocomplete etc.)",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "3ZrZOMtqz",
+                 ":block/string": "Space / F2 / double-click",
+                 ":block/order": 6
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "fBXv8qVC7",
+                   ":block/string": "Finish editing",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "t6LNK6N9w",
+                 ":block/string": "Enter / Esc while editing",
+                 ":block/order": 7
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "YDkeqNSFZ",
+                   ":block/string": "Finish and add a subtopic",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "_HuiKb4kg",
+                 ":block/string": "Tab while editing",
+                 ":block/order": 8
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "UyXP6wvn1",
+                   ":block/string": "Toggle TODO / DONE",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "CxcogcPRD",
+                 ":block/string": "⌘Enter",
+                 ":block/order": 9
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "PI6NQKwHv",
+                   ":block/string": "Delete the selected topics and their subtopics",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "rLEWOXtNl",
+                 ":block/string": "Delete / Backspace",
+                 ":block/order": 10
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "RkNTM2x5W",
+                   ":block/string": "Copy, cut, paste topics",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "I0Pd-uYVM",
+                 ":block/string": "⌘C / ⌘X / ⌘V",
+                 ":block/order": 11
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "bj5Lq_tgH",
+                   ":block/string": "Move selection",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "XVKP4cvOD",
+                 ":block/string": "Arrow keys",
+                 ":block/order": 12
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "rFbpK5xln",
+                   ":block/string": "Multi-select",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "5Nb-5jWe2",
+                 ":block/string": "⇧-click / ⌘-click, ⇧-drag background, ⌘A",
+                 ":block/order": 13
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "NYGovnP3p",
+                   ":block/string": "Move topic up / down",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "5Qw2b021M",
+                 ":block/string": "Alt+↑ / Alt+↓",
+                 ":block/order": 14
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "q10XVYQEN",
+                   ":block/string": "Collapse / expand",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "PqoBdMCCS",
+                 ":block/string": "⌘/ (Ctrl+/)",
+                 ":block/order": 15
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "vSZ--vZpw",
+                   ":block/string": "Undo / redo (a multi-topic action undoes as one step)",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "Ai5fhxefL",
+                 ":block/string": "⌘Z / ⌘⇧Z",
+                 ":block/order": 16
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "U1ZPQlxqE",
+                   ":block/string": "Find",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "KvEFbG0ER",
+                 ":block/string": "⌘F",
+                 ":block/order": 17
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "F1d32cqc9",
+                   ":block/string": "Focus on topic / back out one level",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "t5AU9ov8p",
+                 ":block/string": "⌘] / ⌘[",
+                 ":block/order": 18
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "BdsSnGa9R",
+                   ":block/string": "Zoom in / out / fit",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "42l67c6Pf",
+                 ":block/string": "⌘= / ⌘- / ⌘0",
+                 ":block/order": 19
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "426__MRNP",
+                   ":block/string": "A dashed preview shows where it will land: beside a topic makes it a subtopic, between two topics inserts it there, the other side of the central topic moves it across. Esc cancels; the map scrolls at the edges",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "m4FW5Ue9l",
+                 ":block/string": "Drag a topic",
+                 ":block/order": 20
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "pHa6UK8hh",
+                   ":block/string": "Pan",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "hyEOpktrt",
+                 ":block/string": "Scroll, or drag the background",
+                 ":block/order": 21
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "KlxqZy6nI",
+                   ":block/string": "Zoom",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "BvCyaMvY6",
+                 ":block/string": "⌘+scroll / pinch",
+                 ":block/order": 22
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "pAqHJWw4u",
+                   ":block/string": "Open Roam's image viewer (zoom, copy, download)",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "abffGf-b0",
+                 ":block/string": "Click an image",
+                 ":block/order": 23
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "POTh6duks",
+                   ":block/string": "Link the selected topic to another (then click the target)",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "8DVFPsRub",
+                 ":block/string": "L",
+                 ":block/order": 24
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "EYx11C7KD",
+                   ":block/string": "Remove the link",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "jEv-gh6Jo",
+                 ":block/string": "Click a link, then Delete",
+                 ":block/order": 25
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "qOY2ENQUp",
+                   ":block/string": "Present / minimap / show-hide links / style",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "EF-EyZDT_",
+                 ":block/string": "P / M / R / S",
+                 ":block/order": 26
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "XyRlNCUrr",
+                   ":block/string": "Shortcut list",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "2ZNHhqq-4",
+                 ":block/string": "?",
+                 ":block/order": 27
+                },
+                {
+                 ":block/children": [
+                  {
+                   ":block/uid": "An98dki5S",
+                   ":block/string": "Back to one selected topic, then close",
+                   ":block/order": 0
+                  }
+                 ],
+                 ":block/uid": "fNezH2q0X",
+                 ":block/string": "Esc",
+                 ":block/order": 28
+                }
+               ],
+               ":block/uid": "FdDrgRJqo",
+               ":block/string": "{{[[table]]}}",
+               ":block/order": 1
+              }
+             ],
+             ":block/uid": "gC9q7QaL0",
+             ":block/string": "Keyboard (XMind-style)",
+             ":block/heading": 2,
+             ":block/order": 8
+            },
+            {
+             ":block/children": [
+              {
+               ":block/uid": "NEPasBuPK",
+               ":block/string": "The map only writes what you ask for, via Roam's official API (`data.block.create/update/move/delete/reorderBlocks`). Each write is a step in Roam's own undo history. When one map action makes several writes (deleting several topics, pasting a subtree), the map remembers how many and undoes them together. Roam keeps only the last 50 undo steps, so a batch action is limited to 50 writes; pasting or duplicating more than 40 topics is done in one write (Roam's `fromMarkdown`) so it still undoes in one step. After you type in a topic, or the mapped blocks change from elsewhere, ⌘Z goes back to undoing one step at a time. Groups older than Roam's 50-step history are dropped instead of being half undone. One limit: Roam offers no way to watch the whole graph, so if another tool writes to a different page while the map is open, a grouped ⌘Z can include that change. Find, focus, minimap, export and presenting never write; links write a `((…))` into the first topic. Collapsing a topic sets the block's native open/closed state, so the outline folds the same way.",
+               ":block/order": 0
+              }
+             ],
+             ":block/uid": "6qMlyVjG7",
+             ":block/string": "What it writes",
+             ":block/heading": 2,
+             ":block/order": 9
+            },
+            {
+             ":block/children": [
+              {
+               ":block/uid": "FYXTK0Xla",
+               ":block/string": "Display: plain topics are set as text; common markup (page refs, tags, block refs, bold, highlight, code, TODO) is drawn by a small built-in renderer that uses Roam's own CSS classes. Only components, images and LaTeX go through Roam's `renderString`, under a budget, because each `renderString` call counts toward Roam's API limit of 1,500 calls a minute.",
+               ":block/order": 0
+              },
+              {
+               ":block/uid": "wf9X9Val_",
+               ":block/string": "Speed: a 2,000-topic map opens in about 0.3 s; an edit elsewhere in the graph refreshes it in about 30 ms.",
+               ":block/order": 1
+              },
+              {
+               ":block/uid": "J_xqMrZo8",
+               ":block/string": "Editing: a native `renderBlock` editor is mounted only on the topic being edited.",
+               ":block/order": 2
+              },
+              {
+               ":block/uid": "7aG_lcUHY",
+               ":block/string": "Live updates: an `addPullWatch` on the root keeps the map in sync with edits made anywhere else.",
+               ":block/order": 3
+              },
+              {
+               ":block/uid": "yEw7gb5Yq",
+               ":block/string": "No network requests, no bundled React: it is plain DOM and SVG.",
+               ":block/order": 4
+              }
+             ],
+             ":block/uid": "K5T-c_uiw",
+             ":block/string": "How it works",
+             ":block/heading": 2,
+             ":block/order": 10
+            }
+           ],
+           ":block/uid": "YDdoKRFel",
+           ":block/string": "Mind Map",
+           ":block/heading": 1,
+           ":block/order": 0
+          }
+         ],
+         ":block/uid": "kWImWaAj9",
+         ":block/string": "[[Roam Depot Extensions]]",
+         ":block/order": 0
+        }
+       ],
+       ":block/uid": "VvB0aNpPw",
+       ":block/string": "[[December 15th, 2026]]",
        ":block/order": 0
       }
      ],
