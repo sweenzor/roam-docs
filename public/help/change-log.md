@@ -4,6 +4,26 @@
 
 ### **New Changes**
 
+- [[December 16th, 2026]]
+  - [[Roam Depot Extensions]]
+    - **Sidebar Swap**
+      - Adds a one-click swap button (`⇄`) to every Roam Research right sidebar window header, letting you swap any sidebar card directly with the main window—no hotkeys to memorize.
+      - **Features**
+        - Per-card swap button (`⇄`): Placed neatly next to the native Pin and Close icons in every right sidebar window header. Click any card's `⇄` button to swap that specific card with the main editing view.
+        - Move & close (`Shift + Click`): Hold `Shift` while clicking `⇄` to open the sidebar card in the main window and close it from the sidebar without moving the previous main page into the sidebar.
+        - Supports Pages, Blocks, Mentions, and Graph windows: Automatically detects whether the main view and sidebar card are pages or zoomed blocks so swapping works cleanly in both directions.
+        - Preserves sidebar order and pin state: The note swapped into the right sidebar keeps the original card's vertical position and pinned state (configurable in Settings).
+        - Smart Daily Notes handling: When the main view is on the scrolling Daily Notes log, clicking `⇄` places Today's Daily Note into that sidebar slot (if it exists) so clicking `⇄` again swaps back cleanly (configurable in Settings).
+        - Theme-adaptive & zero dependencies: Uses Roam's native Blueprint button/icon classes with no hardcoded colors, automatically matching Light Mode, Dark Mode, Paper, Roam Studio, and custom `roam/css` themes.
+        - Optional Command Palette actions: Also registers `Sidebar Swap: Swap focused/top sidebar window with main` and `Sidebar Swap: Move focused/top sidebar window to main & close` for keyboard-driven workflows.
+      - **Usage**
+        - Open one or more pages or blocks in the Right Sidebar (`Shift + Click` on any link).
+        - Click the `⇄` button in the header of any sidebar card to swap it with the main window.
+        - Hold `Shift` + Click `⇄` to move that card to the main window and close it in the sidebar.
+      - **Settings**
+        - Open Settings → Roam Depot → Sidebar Swap to configure:
+          - Place Today's Daily Note in sidebar on Daily Notes log __(default: on)__ — When swapping while on the Daily Notes stream, puts Today's Daily Note into the right sidebar slot instead of leaving it empty.
+          - Preserve card order and pin state __(default: on)__ — Keeps the swapped-in card at the same position and pin status in the right sidebar.
 - [[December 15th, 2026]]
   - [[Roam Depot Extensions]]
     - **Mind Map**
