@@ -4,6 +4,14 @@
 
 ### **New Changes**
 
+- [[December 17th, 2026]]
+  - [[Quality of Life Improvements]]
+    - Small speed up to search
+    - Add selected blocks to [[AI]] chat
+      - ![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Fhelp%2FWUYdRhN9Iv.png?alt=media&token=5405c7a0-1913-4c3e-9676-79da9e38e720)
+      - Send to chat from the context menu or select blocks and click the chat window
+    - Search and filter hotkeys
+      - ![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Fhelp%2FTJLSxVnigf.png?alt=media&token=459a990f-d60c-49ad-801c-e5356ab07a86)
 - [[December 16th, 2026]]
   - [[Roam Depot Extensions]]
     - **Sidebar Swap**

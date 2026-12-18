@@ -1,6 +1,6 @@
 {
  "graph": "developer-documentation",
- "exportedAt": "2026-12-16T16:14:45.158Z",
+ "exportedAt": "2026-12-18T11:34:51.173Z",
  "attributes": [
   {
    "attr": ":attrs/lookup",
@@ -94,7 +94,7 @@
   },
   {
    "attr": ":edit/seen-by",
-   "entities": 1119,
+   "entities": 1120,
    "type": "number",
    "example": "830"
   },

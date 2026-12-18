@@ -155,7 +155,7 @@
 - You can't change the name of graphs just yet. As a work around for now, you can create a new graph with your preferred name, export your notes from your old graph, and import them to your new graph. Follow these steps:
   - 1) [[Export]] your graph (click the top right '...' menu and then 'Export All' as EDN format)
   - 2) Create a new graph with the name you want (click your graph name in the top left and then 'Graphs and Settings' from the dropdown)
-  - 3) Once you are in your new graph, click the top right '...' menu and then 'Settings' -> 'Graph' and then restore this graph, by uploading your EDN file. This has then created an identical copy of your graph, with your new name.
+  - 3) Once you are in your new graph, click the top right '...' menu and then 'Settings' -> 'Data & Backups' and then restore this graph, by uploading your EDN or MessagePack file. This has then created an identical copy of your graph, with your new name.
 
 #### **Does Roam have a mobile app? Can I install it on my machine?**
 
@@ -337,7 +337,7 @@
 - Unfortunately it's not possible to merge graphs currently. [Importing]([[Import]]) in EDN format will overwrite the previous content in your graph.
 - If one of the graphs is small, you can manually copy paste each page into another graph. Then, import all your content in EDN format into the small graph to have all your content in one place. 
 - To import in EDN format, go to the ... menu > Graph settings > Restore graphs
-- ![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Fhelp%2FOTJ1ZlcVwn.gif?alt=media&token=ddd6d7a9-b708-40f0-8bd6-0d5587262b95)
+- ![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Fhelp%2FsDKyktxySl.gif?alt=media&token=7f9d8b5b-b818-4b87-aaf0-40c0f704e249)
 
 #### **If I delete a graph, can I reuse that name when creating a new one?**
 

@@ -10,4 +10,4 @@
 
 #### Restore your entire graph from [[EDN]] or [[MessagePack]]
 
-- ![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Fhelp%2FOTJ1ZlcVwn.gif?alt=media&token=ddd6d7a9-b708-40f0-8bd6-0d5587262b95)
+- ![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Fhelp%2FsDKyktxySl.gif?alt=media&token=7f9d8b5b-b818-4b87-aaf0-40c0f704e249)
